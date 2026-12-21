@@ -10,7 +10,7 @@ A série editorial do projeto se chama **Homenagem ou Trabalho**.
 
 ## Ver a página
 
-Endereço público ainda não publicado. Quando o repositório for criado e o GitHub Pages for ativado, o endereço esperado segue o padrão do GitHub Pages do dono do repositório seguido do nome do repositório. Este trecho é um placeholder e deve ser trocado pelo endereço real depois da publicação.
+A página pública está em [Fiscaliza Jaguar](https://r4rafael.github.io/fiscaliza-jaguar/) e o código aberto está em [r4rafael/fiscaliza-jaguar](https://github.com/r4rafael/fiscaliza-jaguar).
 
 Para abrir localmente, baixe ou clone o repositório e abra o arquivo `index.html` no navegador. Também é possível servir a pasta com um servidor local simples.
 
@@ -32,7 +32,7 @@ Limites declarados nesta versão. O custo do mandato é estimativa parcial sem e
 2. Envie todo o conteúdo desta pasta para a branch principal.
 3. Abra as configurações do repositório e entre na área de Pages.
 4. Escolha publicar a partir da branch principal e da pasta raiz.
-5. Aguarde a publicação e troque o placeholder deste README pelo endereço real.
+5. Aguarde a publicação e coloque o endereço real na seção Ver a página deste README.
 6. Confira a página publicada, os cards, as fotos oficiais e os links de fonte.
 
 O arquivo `.nojekyll` já está incluído para o GitHub Pages servir os arquivos sem processamento do Jekyll.
