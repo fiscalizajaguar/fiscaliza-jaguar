@@ -274,6 +274,58 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
 .reportfoot{border-top:1.5px solid #e3e8ec;margin-top:38px;padding-top:24px;color:#5a666f;font-size:14.5px;line-height:1.7}
 .reportfoot .marca{font-weight:900;color:#101418;font-size:17px}
 @media (max-width:820px){.crossrow{grid-template-columns:38px minmax(0,1fr);gap:12px}.crossrow .valor2,.crossrow .acao{grid-column:2}.methodgrid,.sourcegrid{grid-template-columns:1fr}.finding{grid-template-columns:42px minmax(0,1fr);gap:12px}.finding .num2{font-size:32px}.conclusion{padding:22px 20px}}
+.perguntas{border-top:10px solid #101418;padding-top:34px}
+.exemplos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 30px}
+.exemplo{border:1.5px solid #e3e8ec;border-radius:18px;background:#fff;padding:18px;text-align:left;font-family:inherit;display:flex;flex-direction:column;gap:8px;min-height:44px}
+.exemplo:hover,.exemplo.on{border-color:#101418;box-shadow:0 10px 26px rgba(16,20,24,.08)}
+.exemplo .rotulo{font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#e8210c}
+.exemplo b{font-size:17.5px;font-weight:900;line-height:1.35;color:#101418}
+.exemplo span:last-child{color:#5a666f;font-size:14px;line-height:1.55}
+.montador{background:#0c141c;color:#fff;border-radius:24px;padding:28px}
+.montador h3{margin:0 0 8px;font-size:clamp(24px,4vw,34px);font-weight:900;line-height:1.15}
+.montador .ajuda{color:#c7d2db;font-size:15.5px;line-height:1.6;margin:0 0 22px;max-width:760px}
+.escolhas{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.escolhas label{font-size:13.5px;font-weight:900;color:#fff;display:block}
+.escolhas select{width:100%;margin-top:8px;border:1.5px solid #33404a;border-radius:12px;background:#fff;padding:13px 14px;font-size:16px;min-height:52px;color:#101418}
+.tipoRow{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 6px}
+.tipoRow .tipoTitulo{flex:1 1 100%;font-size:13.5px;font-weight:900;color:#fff}
+.tipoBtn{border:2px solid #fff;background:transparent;color:#fff;border-radius:999px;padding:11px 20px;font-weight:900;font-size:15.5px;min-height:48px;font-family:inherit}
+.tipoBtn:hover{background:#fff;color:#101418}
+.tipoBtn.on{background:#e8210c;border-color:#e8210c;color:#fff}
+.resultado{background:#fff;color:#101418;border-radius:20px;padding:26px;margin-top:22px}
+.resultado .metaPergunta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.resultado .metaPergunta span{background:#f2f5f7;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:800;color:#33404a}
+.resultado .metaPergunta span.tipoTag{background:#e8210c;color:#fff}
+.perguntaGerada{font-size:clamp(24px,4.4vw,38px);font-weight:900;line-height:1.22;letter-spacing:-.02em;margin:0 0 18px}
+.basePergunta{border-top:3px solid #101418;padding-top:16px;margin:0 0 14px;color:#33404a;font-size:16px;line-height:1.65}
+.basePergunta b{color:#101418}
+.fontePergunta{color:#5a666f;font-size:14.5px;line-height:1.6;margin:0}
+.fontePergunta a{font-weight:900}
+.respostaCompleta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;color:#33404a;font-size:14.5px;font-weight:700}
+.respostaCompleta span{border:1.5px solid #101418;border-radius:999px;padding:6px 12px;font-weight:900;color:#101418}
+@media (max-width:900px){.escolhas{grid-template-columns:1fr}}
+@media (max-width:600px){.exemplos{grid-template-columns:1fr}.montador{padding:22px 16px}.resultado{padding:20px 16px}.tipoBtn{flex:1 1 40%}}
+
+.asamas{border-top:10px solid #e8210c;padding-top:34px}
+.asamas .alerta{background:#101418;color:#fff;border-radius:24px;padding:28px;margin:24px 0}
+.asamas .alerta .bignum{color:#fff}
+.asamas .alerta p{color:#e7edf2;font-size:17px;line-height:1.65;margin:12px 0 0;max-width:820px}
+.asamas .rotulo{display:inline-block;background:#e8210c;color:#fff;font-weight:900;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:7px 12px;margin-bottom:14px}
+.asamas .rotulo.preto{background:#101418}
+.asamas .rotulo.cinza{background:#eef1f3;color:#33404a}
+.asamas .ev a,.asamas .box a{font-weight:900}
+.asamas .perguntaslista{counter-reset:perg;margin:18px 0 0;padding:0;list-style:none}
+.asamas .perguntaslista li{counter-increment:perg;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid #e3e8ec}
+.asamas .perguntaslista li:before{content:counter(perg);font-size:38px;font-weight:900;line-height:1;color:#e8210c}
+.asamas .perguntaslista b{display:block;font-size:19px;line-height:1.4;margin-bottom:6px}
+.asamas .perguntaslista span{color:#46525b;font-size:15.5px;line-height:1.65}
+.asamas .cards-publicaveis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.asamas .cardpub{border:2px solid #101418;border-radius:20px;padding:22px;background:#fff;display:flex;flex-direction:column}
+.asamas .cardpub h4{margin:0 0 10px;font-size:21px;font-weight:900;line-height:1.25}
+.asamas .cardpub p{margin:0 0 18px;color:#46525b;font-size:15px;line-height:1.6}
+.asamas .cardpub .btn{margin-top:auto;width:100%}
+@media (max-width:900px){.asamas .cards-publicaveis{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.asamas .cards-publicaveis{grid-template-columns:1fr}.asamas .alerta{padding:22px 18px}.asamas .perguntaslista li{grid-template-columns:40px minmax(0,1fr);gap:12px}.asamas .perguntaslista li:before{font-size:30px}}
 </style>
 </head>
 <body>
@@ -534,7 +586,7 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
       <li>Homenageado contra doador de campanha, fornecedor e rede de interesse, porque identidade, financiamento e vínculo causal não estão provados na base atual.</li>
       <li>Comparação com cidades pares e gasto por rua com ordem de serviço georreferenciada, porque essas bases ainda precisam ser coletadas com a mesma régua.</li>
     </ul>
-    <div class="btnrow"><button type="button" class="btn" data-cardgen="cruzamentos">Gerar card dos cruzamentos</button><a class="btn ghost" href="#relatorio-ia">Ler o relatório de conclusão</a></div>
+    <div class="btnrow"><button type="button" class="btn" data-cardgen="cruzamentos">Gerar card dos cruzamentos</button><a class="btn ghost" href="#perguntas-dificeis">Montar pergunta difícil</a><a class="btn ghost" href="#relatorio-ia">Ler o relatório de conclusão</a></div>
   </div>
 </section>
 
@@ -563,6 +615,136 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
   <h2>De onde vêm os números</h2>
   <p class="lede">Tudo aqui sai de fonte oficial e pode ser conferido por qualquer morador, sem cadastro e sem custo.</p>
   <div class="transp" id="transp"></div>
+</section>
+
+
+<section id="asamas" class="asamas">
+  <div class="eyebrow">Saúde, contrato e trabalhador</div>
+  <h2>ASAMAS, quem fiscalizou e quem paga a conta trabalhista</h2>
+  <p class="lede">A Associação Santa Maria de Saúde geriu o Hospital Municipal Walter Ferrari, o Ambulatório de Especialidades e a UPA pelo Contrato de Gestão 01/2019-SES. O contrato acabou, as rescisões não foram pagas segundo a própria Prefeitura em 2025 e, em novembro de 2026, a Câmara ainda precisou pedir o levantamento do passivo. Esta seção separa fato julgado, dado oficial, alegação em documento e dado não localizado.</p>
+
+  <div class="alerta">
+    <span class="rotulo">Dado não localizado</span>
+    <div class="bignum">Sem número público consolidado do passivo</div>
+    <p>Nas fontes oficiais consultadas até 21 de dezembro de 2026, não foi localizado um número público consolidado com quantidade de ações trabalhistas, valor total pleiteado, valor de condenações, acordos, pagamentos, FGTS e INSS pendentes. Por isso esta página não inventa esse número. A ausência vira cobrança com documento, número, prazo e responsável.</p>
+  </div>
+
+  <div class="grid3">
+    <div class="box"><span class="rotulo preto">Fato julgado</span><div class="bignum">R$ 60 milhões</div><p>Valor inicial do contrato de gestão registrado pelo Tribunal de Contas do Estado. O valor total com aditivos alcançou R$ 540 milhões segundo o Acórdão 2983/2025 do Tribunal de Contas da União citado nesta página, com 35 aditivos julgados irregulares no Tribunal de Contas do Estado. Valor total contratado com aditivos não é o mesmo que valor efetivamente transferido, cuja relação completa a Câmara cobrou em 2026. A Segunda Câmara julgou o contrato irregular em acórdão publicado em 1 de junho de 2023 e o Tribunal Pleno negou os recursos da Prefeitura e da ASAMAS em 24 de julho de 2024. Irregularidade julgada não é, sozinha, prejuízo comprovado nem valor a devolver sem decisão específica localizada.</p><p><a href="https://tce.sp.gov.br/sala-imprensa/videos/sessao-ordinaria-tribunal-pleno-24072024" target="_blank" rel="noopener">Abrir a sessão do Tribunal de Contas do Estado ↗</a></p><p><a href="https://www.sijur.com.br/dou/2025/12/15/acordao-2983-2025-plenario.html" target="_blank" rel="noopener">Abrir a reprodução do Acórdão 2983/2025 do Tribunal de Contas da União ↗</a></p></div>
+    <div class="box"><span class="rotulo preto">Dado oficial</span><div class="bignum">31 de dezembro de 2024</div><p>Data em que a vigência se encerrou sem possibilidade de prorrogação, depois do prazo máximo de cinco anos e de uma prorrogação excepcional de até doze meses. O documento da Prefeitura também registra que o Tribunal de Contas julgou irregulares os termos aditivos e a prorrogação excepcional em sessão de 1 de outubro de 2024.</p><p><a href="https://www.jaguariuna.sp.gov.br/atendimento/wp-content/uploads/2024/12/decisao-final.pdf" target="_blank" rel="noopener">Abrir a decisão da Prefeitura de dezembro de 2024 ↗</a></p></div>
+    <div class="box"><span class="rotulo">Dado oficial</span><div class="bignum">Rescisões não pagas</div><p>Em resposta assinada em 2 de junho de 2025 ao Requerimento 269/2025, da vereadora Graça Albaran, a Prefeitura informou que os contratos foram rescindidos e que houve acesso ao seguro desemprego e ao saque do FGTS. Na mesma resposta, afirmou que as verbas rescisórias devidas pela ASAMAS não foram pagas aos ex colaboradores.</p><p><a href="https://jaguariuna.sp.leg.br/wp-content/uploads/2025/05/Of.-SEI-3524709.420.000032782025-10-RESPONDE-REQ.-269-GRACA.pdf" target="_blank" rel="noopener">Abrir a resposta oficial da Prefeitura ↗</a></p></div>
+  </div>
+
+  <div class="crosshead">
+    <h3>Linha do tempo com fonte</h3>
+    <p>Cada marco abaixo diz o tipo de prova. Quando o documento apenas pede informação, ele prova a cobrança, não prova a resposta.</p>
+  </div>
+  <div class="timeline">
+    <div class="ev"><h4>2 de janeiro de 2019, contrato celebrado</h4><p>Dado oficial da Prefeitura. O Contrato de Gestão 01/2019-SES foi celebrado com a ASAMAS para operacionalizar a gestão e a execução de atividades e serviços no Hospital Municipal Walter Ferrari, no Ambulatório de Especialidades e na UPA. O requerimento da Comissão Permanente de Saúde registra que o contrato atribuía à ASAMAS os encargos trabalhistas, previdenciários, fiscais e comerciais e previa prestações de contas, certidões, demonstrativos e Comissão de Acompanhamento e Fiscalização.</p></div>
+    <div class="ev"><h4>1 de junho de 2023, contrato julgado irregular</h4><p>Fato julgado no Tribunal de Contas do Estado. O acórdão da Segunda Câmara publicado nessa data julgou irregular o contrato de gestão de R$ 60 milhões. Esta seção não transforma irregularidade formal em prejuízo comprovado.</p></div>
+    <div class="ev"><h4>31 de dezembro de 2023, limite de cinco anos</h4><p>Dado oficial da Prefeitura. Após prorrogações sucessivas, a vigência atingiu o prazo máximo de cinco anos. A Secretaria de Saúde invocou prorrogação excepcional de até doze meses porque o Chamamento Público 01/2023/SES não havia sido concluído.</p></div>
+    <div class="ev"><h4>24 de julho de 2024, recursos negados</h4><p>Fato julgado no Tribunal Pleno do Tribunal de Contas do Estado. Os recursos ordinários da Prefeitura e da ASAMAS contra a irregularidade do contrato foram conhecidos e não providos.</p></div>
+    <div class="ev"><h4>1 de outubro de 2024, aditivos julgados irregulares</h4><p>Fato julgado citado em decisão oficial da Prefeitura. O Tribunal de Contas julgou irregulares os termos aditivos relativos ao contrato e a prorrogação excepcional, com crítica à falta de planejamento e ao limite de sessenta meses alcançado em 1 de janeiro de 2024. O valor total com aditivos alcançou R$ 540 milhões segundo o Acórdão 2983/2025 do Tribunal de Contas da União citado nesta página. Isso não prova o montante efetivamente transferido mês a mês, que não foi localizado nas fontes oficiais consultadas e foi pedido pela Câmara em 2026.</p></div>
+    <div class="ev"><h4>31 de dezembro de 2024, fim da vigência e desligamentos</h4><p>Dado oficial quanto ao fim da vigência. Alegação em requerimento quanto ao tamanho do desligamento. O Requerimento 001/2025, do vereador Zé Muniz, afirma que 700 funcionários foram desligados nessa data e que as rescisões não haviam sido pagas, pedindo solução, data e cronograma. O número de 700 é tratado aqui como afirmação do requerimento, não como folha oficial conferida.</p><p><a href="https://jaguariuna.sp.leg.br/wp-content/uploads/2025/02/001-RESCISOES-ASAMAS-JM-22.01.-25.pdf" target="_blank" rel="noopener">Abrir o Requerimento 001/2025 ↗</a></p></div>
+    <div class="ev"><h4>Janeiro a maio de 2025, cobrança das rescisões</h4><p>Registro oficial da Câmara. Zé Muniz cobrou as rescisões e depois a multa rescisória. Graça Albaran cobrou o que a gestão sabia sobre o pagamento dos dispensados. A resposta da Prefeitura de 2 de junho de 2025 confirmou rescisões formalizadas, acesso a seguro desemprego e FGTS e verbas rescisórias não pagas.</p></div>
+    <div class="ev"><h4>Agosto de 2026, a cobrança volta</h4><p>Registro oficial da Câmara. O vereador Dr. Elcio apresentou o Requerimento 196/2026 sobre pagamento de verbas rescisórias de ex funcionários e o Requerimento 198/2026 sobre o número de funcionários da ASAMAS por categoria e período nas unidades de saúde.</p></div>
+    <div class="ev"><h4>10 e 17 de novembro de 2026, Câmara pede o levantamento completo</h4><p>Registro oficial da Câmara. Foram lidos e aprovados requerimentos pedindo passivo trabalhista, repasses, fiscalização, prestações de contas, encerramento, sindicância da Portaria 212/2025, créditos municipais, transição dos serviços e situação judicial e trabalhista. O Requerimento 326/2026, da Comissão Permanente de Saúde, pede número total de ações, relação processo a processo, valores, instâncias, trânsito em julgado, acordos, pagamentos, participação do Município, provisão contábil e impacto no orçamento.</p><p><a href="https://www.jaguariuna.sp.leg.br/publicacoes?type=REQUERIMENTO&amp;page=3" target="_blank" rel="noopener">Abrir os requerimentos na Câmara ↗</a></p></div>
+    <div class="ev"><h4>21 de dezembro de 2026, situação localizada</h4><p>Dado não localizado nas fontes oficiais consultadas. Não foi localizado número público consolidado do passivo trabalhista, nem acordo geral, cronograma de pagamento ou responsável final pelo pagamento. Também não foi localizada nesta coleta uma decisão oficial acessível que permita afirmar responsabilidade subsidiária do Município de forma geral para todos os trabalhadores. Cada processo pode ter decisão própria e precisa ser mostrado processo a processo.</p></div>
+  </div>
+
+  <div class="crosshead">
+    <h3>O que está provado, o que é alegação e o que falta</h3>
+  </div>
+  <div class="grid2">
+    <div class="box"><span class="rotulo preto">Fato julgado</span><h3>Contrato e aditivos irregulares no Tribunal de Contas</h3><p>O contrato foi julgado irregular e os recursos foram negados em 2024. Os termos aditivos e a prorrogação excepcional também foram julgados irregulares segundo decisão oficial da Prefeitura que cita a sessão de 1 de outubro de 2024. Isso prova irregularidade no julgamento de contas. Não prova, sozinho, desvio, prejuízo em valor fechado ou crime.</p></div>
+    <div class="box"><span class="rotulo preto">Dado oficial</span><h3>Verbas rescisórias não pagas em junho de 2025</h3><p>A Prefeitura respondeu por escrito que as verbas rescisórias devidas pela ASAMAS não foram pagas. A mesma resposta separa acesso a seguro desemprego e saque do FGTS de pagamento das rescisões. Uma coisa não quita a outra.</p></div>
+    <div class="box"><span class="rotulo cinza">Alegação em documento</span><h3>700 desligados</h3><p>O número aparece no Requerimento 001/2025. Ele mostra a dimensão afirmada pelo vereador autor e a urgência da cobrança. Para virar dado fechado, a Câmara precisa publicar a relação oficial de desligados por categoria, período e unidade, como o Requerimento 198/2026 voltou a pedir em 2026.</p></div>
+    <div class="box"><span class="rotulo">Não localizado</span><h3>Passivo, processos e quem paga</h3><p>Não foram localizados nas fontes oficiais consultadas o total de ações, o valor pleiteado, condenações definitivas, execuções, acordos, pagamentos já feitos, FGTS e INSS pendentes, provisão contábil e cronograma. Sem isso, qualquer número fechado seria chute.</p></div>
+  </div>
+
+  <div class="crosshead">
+    <h3>Quem cobrou na Câmara</h3>
+    <p>Registro oficial localizado não prova fiscalização completa nem prova omissão de quem não aparece em um item específico. Ele mostra quem assinou a cobrança pública. A pergunta seguinte é quem acompanhou até a resposta chegar com documento.</p>
+  </div>
+  <div class="crosslist">
+    <div class="crossrow"><div class="pos">2025</div><div><h4>Rescisões e multa</h4><p>Requerimento 001/2025 e cobrança da multa rescisória em março de 2025.</p></div><div class="valor2">Zé Muniz<span>primeira cobrança localizada na base da Câmara</span></div><div class="acao"><span class="status redbg">Cronograma cobrado</span></div></div>
+    <div class="crossrow"><div class="pos">2025</div><div><h4>Pagamento dos dispensados</h4><p>Requerimento 269/2025, respondido pela Prefeitura em 2 de junho de 2025 com a confirmação de rescisões não pagas.</p></div><div class="valor2">Graça Albaran<span>resposta oficial localizada</span></div><div class="acao"><span class="status">Resposta sem valor</span></div></div>
+    <div class="crossrow"><div class="pos">2026</div><div><h4>Verbas e quadro de funcionários</h4><p>Requerimentos 196/2026 e 198/2026, em agosto de 2026.</p></div><div class="valor2">Dr. Elcio<span>pagamento e quantitativo por categoria</span></div><div class="acao"><span class="status redbg">Número cobrado</span></div></div>
+    <div class="crossrow"><div class="pos">2026</div><div><h4>Relação contratual e fiscalização</h4><p>Requerimento 309/2026, lido e aprovado em 10 de novembro de 2026, com Ana Paula Espina, Zé Muniz, Jorge Luiz de Souza, Dr. Elcio, Graça Albaran e Claudio Polaco na pauta oficial.</p></div><div class="valor2">Seis vereadores<span>repasses, contas, fiscalização e passivo</span></div><div class="acao"><span class="status">Aprovado</span></div></div>
+    <div class="crossrow"><div class="pos">2026</div><div><h4>Levantamento do passivo trabalhista</h4><p>Requerimento 326/2026, da Comissão Permanente de Saúde, lido e aprovado em 10 de novembro de 2026.</p></div><div class="valor2">Comissão de Saúde<span>processo a processo, valor e risco ao Município</span></div><div class="acao"><span class="status redbg">Levantamento cobrado</span></div></div>
+    <div class="crossrow"><div class="pos">2026</div><div><h4>Execução, encerramento e sindicância</h4><p>Requerimento 328/2026, com Jorge Luiz de Souza, Graça Albaran, Ana Paula Espina, Zé Muniz e Dr. Elcio na pauta oficial, incluindo a sindicância da Portaria 212/2025.</p></div><div class="valor2">Cinco vereadores<span>contas, passivo e repercussão financeira</span></div><div class="acao"><span class="status">Aprovado</span></div></div>
+    <div class="crossrow"><div class="pos">2026</div><div><h4>Encerramento e situação judicial</h4><p>Requerimento 346/2026, com Paula Savioli, Priscila Adabo, Rafael Blanco, Claudio Anastácio, Geruza Reis, Rose Guerreira, Rodrigo Reis, Zé Muniz e Cristiano Cecon na pauta oficial de 17 de novembro de 2026.</p></div><div class="valor2">Nove vereadores<span>repasses, fiscalização, créditos e verbas trabalhistas</span></div><div class="acao"><span class="status">Aprovado</span></div></div>
+    <div class="crossrow"><div class="pos">2026</div><div><h4>Faturamento do SUS nas gestões</h4><p>Requerimento 333/2026, de Jorge Luiz de Souza, pedindo os responsáveis nominais pelo fechamento e transmissão da produção e do faturamento do SUS nas gestões ASAMAS, Cisne e gestão direta.</p></div><div class="valor2">Jorge Luiz de Souza<span>responsável nominal cobrado</span></div><div class="acao"><span class="status">Aprovado</span></div></div>
+  </div>
+  <p class="ressalva">Na base de publicações da Câmara conferida nesta página, dez requerimentos citam ASAMAS no título ou na ementa entre fevereiro de 2025 e novembro de 2026. A contagem usa a base oficial da Câmara e não mede trabalho fora do registro, reunião sem ata pública ou cobrança sem documento publicado.</p>
+
+  <div class="crosshead">
+    <h3>Perguntas difíceis para os vereadores que deveriam fiscalizar</h3>
+    <p>Sem acusar omissão individual sem prova. A cobrança é pública e simples. Quem fiscalizou mostra o documento. Quem ainda não tem a resposta diz o prazo e acompanha até ela chegar.</p>
+  </div>
+  <ol class="perguntaslista">
+    <li><div><b>Quanto é o passivo trabalhista total hoje, separado por rescisão, salário, férias, décimo terceiro, FGTS, INSS, multa e honorários</b><span>Resposta completa traz planilha pública, data de corte, metodologia e responsável pelo cálculo.</span></div></li>
+    <li><div><b>Quantos processos trabalhistas existem, em quais varas e tribunais, com que valor de causa, sentença, recurso, execução, acordo e pagamento</b><span>Resposta completa traz a relação processo a processo pedida no Requerimento 326/2026, sem expor dado pessoal desnecessário.</span></div></li>
+    <li><div><b>Quem paga cada parte, ASAMAS, Município por decisão judicial específica, acordo ou outra fonte, e qual é o cronograma</b><span>Responsabilidade geral não se afirma sem decisão localizada. Cada obrigação precisa de fundamento, valor e data.</span></div></li>
+    <li><div><b>Quais encargos foram conferidos mês a mês durante o contrato e onde estão as certidões, guias e relatórios da Comissão de Acompanhamento e Fiscalização</b><span>Se a conferência existiu, o documento aparece. Se não existiu, a Câmara diz quem deveria conferir e o que mudou depois.</span></div></li>
+    <li><div><b>Onde estão as prestações de contas analisadas, com parecer, glosa, retenção, sanção e providência após o julgamento de irregularidade</b><span>Prestação entregue não é prestação analisada. A resposta precisa separar entrega, análise e consequência.</span></div></li>
+    <li><div><b>Quanto foi efetivamente repassado à ASAMAS em toda a vigência, com contrato original, todos os aditivos, reajustes e repasses extraordinários</b><span>O valor inicial de R$ 60 milhões e o total de R$ 540 milhões com aditivos não substituem a prova do total efetivamente repassado.</span></div></li>
+    <li><div><b>Por que o cidadão ainda não tem um número público consolidado quase dois anos depois do fim do contrato</b><span>A resposta precisa dizer qual órgão segura o dado, qual documento falta e qual data pública encerra a espera.</span></div></li>
+    <li><div><b>Qual vereador ou comissão acompanhará cada requerimento até a resposta completa e publicará o resultado para o trabalhador conferir</b><span>Requerimento aprovado é começo. Fiscalização que dura termina com resposta, conferência e cobrança do prazo seguinte.</span></div></li>
+  </ol>
+
+  <div class="crosshead">
+    <h3>Cards publicáveis da ASAMAS</h3>
+    <p>Escolha um card, confira a prévia e publique em feed, story ou WhatsApp e X. A legenda pronta traz fonte, data e o endereço do Fiscaliza Jaguar dentro do texto.</p>
+  </div>
+  <div class="cards-publicaveis">
+    <div class="cardpub"><h4>Linha do tempo ASAMAS</h4><p>Contrato em 2019, irregularidade julgada, fim em 2024, rescisões não pagas em 2025 e levantamento cobrado em 2026.</p><button type="button" class="btn" data-cardgen="asamas" data-idx="0">Gerar card da linha do tempo</button></div>
+    <div class="cardpub"><h4>Contrato e aditivos</h4><p>R$ 60 milhões iniciais, R$ 540 milhões com 35 aditivos e total efetivamente repassado ainda cobrado pela Câmara.</p><button type="button" class="btn" data-cardgen="asamas" data-idx="1">Gerar card do contrato</button></div>
+    <div class="cardpub"><h4>Passivo sem número público</h4><p>Quantidade de ações e valor total não localizados nas fontes oficiais consultadas. A lacuna vira cobrança.</p><button type="button" class="btn" data-cardgen="asamas" data-idx="2">Gerar card do passivo</button></div>
+    <div class="cardpub"><h4>Quem cobrou na Câmara</h4><p>Dez requerimentos citando ASAMAS na base oficial entre 2025 e 2026 e as cobranças de novembro de 2026.</p><button type="button" class="btn" data-cardgen="asamas" data-idx="3">Gerar card de quem cobrou</button></div>
+    <div class="cardpub"><h4>Pergunta difícil aos vereadores</h4><p>Quanto é o passivo, quem paga, qual cronograma e qual vereador acompanha até a resposta completa.</p><button type="button" class="btn" data-cardgen="asamas" data-idx="4">Gerar card da pergunta</button></div>
+  </div>
+
+  <p class="ressalva">Fontes oficiais usadas nesta seção, Tribunal de Contas do Estado de São Paulo, Tribunal de Contas da União, Prefeitura Municipal de Jaguariúna e Câmara Municipal de Jaguariúna, com coleta em 21 de dezembro de 2026. Processo trabalhista individual pode ter decisão própria em vara, Tribunal Regional do Trabalho da 15ª Região ou Tribunal Superior do Trabalho. Sem documento oficial acessível localizado para o conjunto, esta seção não fecha quantidade, valor, acordo, pagamento ou responsabilidade geral.</p>
+</section>
+
+<section id="perguntas-dificeis" class="perguntas">
+  <div class="eyebrow">Cobre com documento</div>
+  <h2>Perguntas difíceis</h2>
+  <p class="lede">Monte a sua pergunta cruzando assunto, bairro ou rua, vereador e tipo de pergunta. A base vem dos dados já apurados nesta página e, quando o vínculo não foi localizado em fonte oficial, a pergunta cobra justamente essa ausência.</p>
+
+  <h3 style="font-size:22px;font-weight:900;margin:0 0 14px">Exemplos prontos para tocar e cobrar</h3>
+  <div class="exemplos" id="exemplosPerguntas"></div>
+
+  <div class="montador">
+    <h3>Monte a sua pergunta</h3>
+    <p class="ajuda">Escolha o assunto, o bairro ou a rua quando houver dado na base, quem deve responder e o tipo de pergunta. Depois gere, confira a base e compartilhe no card.</p>
+    <div class="escolhas">
+      <label>Assunto<select id="perguntaAssunto"></select></label>
+      <label>Bairro ou rua<select id="perguntaLocal"></select></label>
+      <label>Quem responde<select id="perguntaVereador"></select></label>
+    </div>
+    <div class="tipoRow" id="perguntaTipos" role="group" aria-label="Tipo de pergunta">
+      <span class="tipoTitulo">Tipo de pergunta</span>
+    </div>
+    <div class="btnrow">
+      <button type="button" class="btn" id="gerarPergunta">Gerar pergunta difícil</button>
+      <button type="button" class="btn ghost" id="gerarOutraPergunta">Gerar outra</button>
+    </div>
+    <div class="resultado" aria-live="polite">
+      <div class="metaPergunta" id="metaPergunta"></div>
+      <p class="perguntaGerada" id="textoPergunta"></p>
+      <p class="basePergunta" id="basePergunta"></p>
+      <p class="fontePergunta" id="fontePergunta"></p>
+      <div class="respostaCompleta"><span>Documento</span><span>Número</span><span>Prazo</span><span>Responsável</span> Resposta completa traz os quatro.</div>
+      <div class="btnrow">
+        <button type="button" class="btn" id="cardPergunta">Gerar card da pergunta</button>
+        <button type="button" class="btn ghost" id="copiarPergunta">Copiar pergunta com a base</button>
+      </div>
+      <p class="statusline" id="statusPergunta"></p>
+    </div>
+  </div>
+  <p class="ressalva">Pergunta gerada não acusa crime, intenção ou preguiça sem prova. Não localizado quer dizer não localizado nas fontes oficiais consultadas na coleta de 21 de dezembro de 2026. Quem responde pode desfazer a cobrança mostrando o documento.</p>
 </section>
 
 <section id="relatorio-ia" class="report">
@@ -1344,7 +1526,7 @@ function desenhaCard(){
  /* rodapé medido primeiro, com altura dinâmica e espaço do QR reservado,
     para número, fonte, data, marca, QR e endereço nunca se encavalarem */
  var qrTam=base.qr,larguraRodape=largura-qrTam-40;
- var fonteBloco=blocoTexto(ctx,"Fonte oficial, Câmara de Jaguariúna e PNCP","800",25,larguraRodape,1.3);
+ var fonteBloco=blocoTexto(ctx,cardAtual.fonteCard||"Fonte oficial, Câmara de Jaguariúna e PNCP","800",25,larguraRodape,1.3);
  var coletaBloco=blocoTexto(ctx,"Coleta de 21 de dezembro de 2026 · fiscalizajaguar.github.io/fiscaliza-jaguar","600",23,larguraRodape,1.3);
  var linkBloco=blocoTexto(ctx,cardAtual.link.replace("https://",""),"600",23,larguraRodape,1.3);
  var rodapeAltura=Math.max(qrTam+16,fonteBloco.altura+coletaBloco.altura+linkBloco.altura);
@@ -1570,6 +1752,518 @@ dadosCard=function(tipo,idx){
 };
 ligaCards();
 
+</script>
+<script>
+/* perguntas difíceis, cruzando assunto, bairro ou rua, vereador e tipo */
+var SITE_PERGUNTA="https://fiscalizajaguar.github.io/fiscaliza-jaguar/";
+var FONTE_CAMARA={label:"Câmara Municipal de Jaguariúna",url:"https://www.jaguariuna.sp.leg.br/publicacoes?group=legislativo",card:"Fonte oficial, Câmara de Jaguariúna"};
+var ASSUNTOS=[
+ {id:"saude",label:"Saúde",temas:["Saúde"],eixo:0,areas:["Saúde"]},
+ {id:"educacao",label:"Educação",temas:["Educação"],eixo:1,areas:["Educação","Alimentação e merenda"]},
+ {id:"mobilidade",label:"Mobilidade e transporte",temas:["Trânsito e mobilidade"],eixo:2,areas:["Transporte"]},
+ {id:"urbanismo",label:"Urbanismo e serviços urbanos",temas:["Parques e praças","Limpeza e poda","Água e esgoto","Asfalto e buracos","Iluminação","Meio ambiente"],eixo:8,areas:["Obras e serviços urbanos","Água, esgoto e meio ambiente"]},
+ {id:"seguranca",label:"Segurança",temas:["Segurança"],eixo:3,areas:["Segurança"]},
+ {id:"cultura",label:"Cultura, esporte e lazer",temas:["Cultura e eventos","Parques e praças"],eixo:6,areas:["Cultura e esporte"]},
+ {id:"contratos",label:"Contratos e prestadores"},
+ {id:"contas",label:"Contas da cidade"},
+ {id:"homenagens",label:"Homenagens"},
+ {id:"viagens",label:"Viagens e diárias"},
+ {id:"leis",label:"Leis de benefício"}
+];
+var TIPOS_PERGUNTA=[["porque","Por quê"],["como","Como"],["quanto","Quanto"],["quando","Quando"]];
+var selPergunta={assunto:"contratos",local:0,vereador:-1,tipo:"porque",variante:0};
+var perguntaAtual=null;
+
+var LOCAIS_PERGUNTA=[{tipo:"cidade",nome:"Cidade toda",label:"Cidade toda"}];
+REP.forEach(function(r,i){LOCAIS_PERGUNTA.push({tipo:"rep",rep:i,nome:r.nome,bairro:r.bairro,label:r.nome+(r.bairro?", "+r.bairro:"")+" · "+r.n+" pedidos repetidos"});});
+(function(){
+ var cont={},limpos={};
+ ITEMS.forEach(function(it){if(it.b)cont[it.b]=(cont[it.b]||0)+1;});
+ Object.keys(cont).forEach(function(b){
+  if(/Indicação|Requerimento|Vereador|Vereadora/.test(b))return;
+  if(["Sto","Vargeão A","Caputuna O","João Alfo Nassif"].indexOf(b)>=0)return;
+  var chave=norm(b);
+  if(!limpos[chave]||b.length>limpos[chave].nome.length)limpos[chave]={nome:b,n:cont[b]};
+  else limpos[chave].n+=cont[b];
+ });
+ Object.keys(limpos).map(function(k){return limpos[k];})
+  .sort(function(a,b){return b.n-a.n||a.nome.localeCompare(b.nome,"pt-BR");})
+  .forEach(function(x){LOCAIS_PERGUNTA.push({tipo:"bairro",nome:x.nome,label:x.nome+" · bairro citado nas propostas"});});
+})();
+
+function decPergunta(v){return String(v).replace(".",",");}
+function assuntoPergunta(){return ASSUNTOS.filter(function(a){return a.id===selPergunta.assunto;})[0];}
+function localPergunta(){return LOCAIS_PERGUNTA[selPergunta.local];}
+var TEXTO_NORM_PERGUNTA=ITEMS.map(function(it){return norm(it.t+" "+it.r+" "+it.k+" "+it.b);});
+function citaLocalPergunta(it,local,idx){
+ if(local.tipo==="cidade")return true;
+ if(!local._norm)local._norm=norm(local.nome);
+ return TEXTO_NORM_PERGUNTA[idx].indexOf(local._norm)>=0;
+}
+function contaPergunta(filtro){return ITEMS.filter(filtro).length;}
+function linkContratoPergunta(c){
+ return "https://pncp.gov.br/app/contratos/"+c.pncp.split("-2-")[0]+"/"+c.pncp.split("/")[1]+"/"+Number(c.pncp.split("-2-")[1].split("/")[0]);
+}
+
+function fatoPergunta(){
+ var a=assuntoPergunta(),local=localPergunta(),ver=selPergunta.vereador;
+ var v=ver>=0?VER[ver]:null,p=ver>=0?PER[ver]:null;
+ var alvo=v?v.urna+", ":"Câmara de Jaguariúna, ";
+ var quem=v?v.urna:"a Câmara";
+ var cidade=local.tipo==="cidade";
+ var localSobre=cidade?"na cidade inteira":"sobre "+local.nome;
+ var fonte=FONTE_CAMARA,base="",nums=[],perguntas=null;
+
+ if(a.eixo!==undefined){
+  var demanda=SP.demanda[a.eixo],projetos=SP.propostas[a.eixo],impacto=SP.impacto[a.eixo];
+  var doTema=function(it){return a.temas.indexOf(it.tema)>=0&&(it.g==="pedidos"||it.g==="perguntas");};
+  var nCidade=contaPergunta(doTema);
+  var nLocal=contaPergunta(function(it,idx){return doTema(it)&&citaLocalPergunta(it,local,idx);});
+  var nRecorte=contaPergunta(function(it,idx){return doTema(it)&&citaLocalPergunta(it,local,idx)&&(ver<0||it.a.indexOf(ver)>=0);});
+  var valorArea=a.areas.reduce(function(s,area){return s+(AGG.areaValor[area]||0);},0);
+  var maiorArea=CONTRATOS.filter(function(c){return a.areas.indexOf(c.area)>=0;}).sort(function(x,y){return y.atual-x.atual;})[0];
+  var repLocal=local.tipo==="rep"?REP[local.rep]:null;
+  nums=[[decPergunta(demanda),"demanda registrada no eixo"],[String(projetos),"projetos de lei no eixo"],[String(impacto),"pontos de impacto das leis"],[fmt(nRecorte),"propostas no recorte escolhido"]];
+  if(repLocal&&nLocal>0){
+   nums[3]=[String(repLocal.n),"pedidos repetidos no local"];
+   base=local.nome+" soma "+repLocal.n+" pedidos repetidos de "+repLocal.tema.toLowerCase()+" entre "+mesAno(repLocal.de)+" e "+mesAno(repLocal.ate)+", com "+repLocal.autores+(repLocal.autores===1?" vereador pedindo":" vereadores pedindo")+", e "+a.label.toLowerCase()+" tem demanda registrada de "+decPergunta(demanda)+" na cidade.";
+   perguntas={
+    porque:[alvo+"por que "+local.nome+" soma "+repLocal.n+" pedidos repetidos desde "+mesAno(repLocal.de)+" e a solução ainda não aparece documentada para quem usa o local?",
+            alvo+"por que o pedido sobre "+local.nome+" precisou voltar "+repLocal.n+" vezes e qual documento mostra o que foi feito em cada vez?"],
+    como:[alvo+"como "+local.nome+" vai sair da lista de pedidos repetidos, com ordem de serviço, gasto e responsável publicados?",
+          alvo+"como o morador acompanha a solução de "+local.nome+" sem depender de promessa, qual é o documento de andamento?"],
+    quanto:[alvo+"quanto foi gasto de fato em "+local.nome+" e quanto ainda falta, com medição e pagamento publicados?",
+            alvo+"quanto do dinheiro de "+a.label.toLowerCase()+" chegou a "+local.nome+", já que pagamento e entrega no local não foram localizados nesta coleta?"],
+    quando:[alvo+"quando "+local.nome+" recebe a solução pedida "+repLocal.n+" vezes, com data e responsável pelo prazo?",
+            alvo+"quando sai a resposta documentada sobre "+local.nome+", o primeiro pedido repetido é de "+mesAno(repLocal.de)+"?"]
+   };
+  }else if(!cidade&&nLocal===0){
+   base="Nenhuma proposta de "+a.label.toLowerCase()+" citando "+local.nome+" foi localizada na base conferida, enquanto a cidade soma "+fmt(nCidade)+" propostas de pedidos e perguntas nesse assunto e os contratos vigentes da área somam "+moeda(valorArea)+" no PNCP, valor contratado e não valor pago.";
+   perguntas={
+    porque:[alvo+"por que nenhuma proposta de "+a.label.toLowerCase()+" citando "+local.nome+" aparece na base, quem responde por esse assunto ali?",
+            alvo+"por que "+local.nome+" fica fora do registro de "+a.label.toLowerCase()+" enquanto a cidade soma "+fmt(nCidade)+" propostas no assunto?"],
+    como:[alvo+"como o morador de "+local.nome+" acompanha "+a.label.toLowerCase()+" se o vínculo entre o local e o assunto não aparece em documento público localizado?",
+          alvo+"como "+quem+" fiscaliza "+a.label.toLowerCase()+" em "+local.nome+" e onde esse acompanhamento fica publicado?"],
+    quanto:[alvo+"quanto do dinheiro de "+a.label.toLowerCase()+" chegou a "+local.nome+" com documento, já que esse vínculo não foi localizado na base?",
+            alvo+"quanto foi gasto de fato com "+a.label.toLowerCase()+" em "+local.nome+", com medição, pagamento e responsável publicados?"],
+    quando:[alvo+"quando a Câmara publica dado de "+a.label.toLowerCase()+" por bairro e por rua, para "+local.nome+" sair da ausência de registro?",
+            alvo+"quando "+local.nome+" entra no mapa público de "+a.label.toLowerCase()+" com número, prazo e responsável?"]
+   };
+  }else if(v&&nRecorte===0){
+   base="Nenhuma proposta de "+a.label.toLowerCase()+" de autoria de "+v.urna+" foi localizada "+localSobre+" na base conferida, enquanto o recorte soma "+fmt(nLocal)+" propostas de pedidos e perguntas e o eixo tem demanda registrada de "+decPergunta(demanda)+".";
+   perguntas={
+    porque:[alvo+"por que nenhuma proposta sua de "+a.label.toLowerCase()+" aparece "+localSobre+" e qual documento mostra sua atuação nesse assunto?",
+            alvo+"por que "+a.label.toLowerCase()+" "+localSobre+" não tem registro de autoria sua, quem está cobrando isso na Câmara?"],
+    como:[alvo+"como você fiscaliza "+a.label.toLowerCase()+" "+localSobre+" e onde o morador confere esse trabalho em documento?",
+          alvo+"como sua atuação em "+a.label.toLowerCase()+" chega a quem mora "+(cidade?"na cidade inteira":"perto de "+local.nome)+", com número e prazo?"],
+    quanto:[alvo+"quanto do dinheiro de "+a.label.toLowerCase()+" você já cobrou com documento "+localSobre+", com valor pago e prestação de contas?",
+            alvo+"quanto resultado mensurável sua atuação em "+a.label.toLowerCase()+" entregou "+localSobre+" até agora?"],
+    quando:[alvo+"quando você apresenta cobrança ou proposta de "+a.label.toLowerCase()+" "+localSobre+" com prazo de resposta?",
+            alvo+"quando o morador vê documento público da sua atuação em "+a.label.toLowerCase()+" "+localSobre+"?"]
+   };
+  }else{
+   var gancho=a.id==="mobilidade"?"tem demanda registrada de "+decPergunta(demanda)+" e nenhum projeto de lei no eixo":
+    a.id==="saude"?"tem a maior demanda registrada, "+decPergunta(demanda)+", e nenhuma das leis de benefício tem indicador público de resultado localizado":
+    "tem demanda registrada de "+decPergunta(demanda)+", "+projetos+" projetos de lei no eixo e impacto "+impacto+" nas leis de benefício";
+   base=a.label+" "+gancho+", o recorte escolhido soma "+fmt(nRecorte)+" propostas e os contratos vigentes da área somam "+moeda(valorArea)+" no PNCP, valor contratado e não valor pago.";
+   perguntas={
+    porque:[alvo+"por que "+a.label.toLowerCase()+" "+gancho+" "+localSobre+"?",
+            alvo+"por que a pauta de lei não acompanha a demanda de "+a.label.toLowerCase()+" "+localSobre+", qual é o plano com documento?"],
+    como:[alvo+"como "+a.label.toLowerCase()+" sai do pedido repetido e vira entrega medida "+localSobre+", com responsável e prazo?",
+          alvo+"como a Câmara fiscaliza o dinheiro de "+a.label.toLowerCase()+" "+localSobre+" e onde ficam medição e pagamento?"],
+    quanto:[alvo+"quanto foi pago de fato em "+a.label.toLowerCase()+" "+localSobre+", já que o valor contratado da área soma "+moeda(valorArea)+" e pagamento por contrato não foi localizado?",
+            alvo+"quanto resultado de "+a.label.toLowerCase()+" foi medido "+localSobre+", com número de antes e depois publicado?"],
+    quando:[alvo+"quando "+a.label.toLowerCase()+" ganha indicador público de resultado "+localSobre+", com data para a primeira publicação?",
+            alvo+"quando a demanda de "+a.label.toLowerCase()+" vira lei de benefício ou cobrança com resposta "+localSobre+", qual é o prazo?"]
+   };
+  }
+ }
+
+ if(a.id==="contratos"){
+  var top8=AGG.topPrestadores;
+  var contratosLocal=cidade?[]:CONTRATOS.filter(function(c){return norm(c.objeto).indexOf(norm(local.nome))>=0;});
+  var maiorLocal=contratosLocal.slice().sort(function(x,y){return y.atual-x.atual;})[0];
+  fonte={label:"PNCP e Câmara Municipal de Jaguariúna",url:maiorLocal?linkContratoPergunta(maiorLocal):"https://www.gov.br/pncp/pt-br",card:"Fonte oficial, PNCP e Câmara de Jaguariúna"};
+  nums=[["57,8%","do valor vigente nos oito maiores prestadores"],["R$ 77,1 mi","com os oito maiores prestadores"],["0","requerimento com nome empresarial exato"],["1.102","contratos e empenhos vigentes no PNCP"]];
+  if(!cidade&&maiorLocal){
+   var valorLocal=contratosLocal.reduce(function(s,c){return s+(c.atual||0);},0);
+   nums=[[moeda(valorLocal),"contratado citando o local no objeto"],[String(contratosLocal.length),contratosLocal.length===1?"contrato citando o local":"contratos citando o local"],["57,8%","do valor vigente nos oito maiores prestadores"],["0","requerimento com nome empresarial exato"]];
+   base=contratosLocal.length+(contratosLocal.length===1?" contrato do recorte cita ":" contratos do recorte citam ")+local.nome+" pelo nome exato no objeto, somando "+moeda(valorLocal)+" de valor contratado vigente, e a finalidade publicada não prova solução de pedido do local.";
+   perguntas={
+    porque:[alvo+"por que o contrato que cita "+local.nome+" soma "+moeda(valorLocal)+" e a entrega no local ainda não aparece medida em documento público?",
+            alvo+"por que dinheiro contratado citando "+local.nome+" não vem acompanhado de prestação de contas localizada?"],
+    como:[alvo+"como a Câmara fiscaliza o contrato de "+maiorLocal.empresa+" ligado a "+local.nome+", com medição e pagamento publicados?",
+          alvo+"como o morador confere o que o contrato citando "+local.nome+" entregou de fato no local?"],
+    quanto:[alvo+"quanto dos "+moeda(valorLocal)+" contratados citando "+local.nome+" já foi pago e quanto virou entrega no local?",
+            alvo+"quanto custou cada entrega do contrato de "+maiorLocal.empresa+" em "+local.nome+", com nota e medição?"],
+    quando:[alvo+"quando sai a prestação de contas do contrato que cita "+local.nome+", com prazo e responsável pela fiscalização?",
+            alvo+"quando o contrato ligado a "+local.nome+" vence ou renova e qual documento justifica a decisão?"]
+   };
+  }else if(!cidade){
+   base="Nenhum contrato do recorte dos 114 maiores valores cita "+local.nome+" pelo nome exato no objeto, contrato genérico de manutenção pode não citar a rua e os oito maiores prestadores concentram 57,8% do valor contratado vigente sem requerimento citando o nome empresarial exato.";
+   perguntas={
+    porque:[alvo+"por que nenhum contrato do recorte cita "+local.nome+" no objeto e quem mostra quanto foi gasto ali com documento?",
+            alvo+"por que o gasto em "+local.nome+" não aparece ligado a contrato, ordem de serviço e pagamento públicos?"],
+    como:[alvo+"como a Câmara liga contrato, gasto e entrega em "+local.nome+" para o morador conferir sem adivinhar?",
+          alvo+"como "+quem+" fiscaliza o dinheiro que deveria chegar a "+local.nome+" e onde isso fica publicado?"],
+    quanto:[alvo+"quanto foi gasto de fato em "+local.nome+" no mandato, com contrato, medição e pagamento nomeados?",
+            alvo+"quanto dos R$ 133,4 milhões contratados vigentes chegou a "+local.nome+" e qual documento prova?"],
+    quando:[alvo+"quando a Câmara publica gasto por rua e por bairro, para "+local.nome+" sair da ausência de vínculo localizado?",
+            alvo+"quando "+local.nome+" ganha documento público ligando contrato, gasto e solução?"]
+   };
+  }else if(v){
+   base="Os oito maiores prestadores concentram R$ 77,1 milhões, 57,8% do valor contratado vigente, nenhum requerimento conferido cita um deles pelo nome empresarial exato e "+v.urna+" soma "+p.fiscTotal+" fiscalizações registradas, com "+p.fiscResp+" respostas registradas.";
+   perguntas={
+    porque:[alvo+"por que nenhuma cobrança sua cita pelo nome exato um dos oito maiores prestadores, que concentram R$ 77,1 milhões contratados?",
+            alvo+"por que contrato grande segue sem fiscal nominal localizado e qual documento mostra sua fiscalização dele?"],
+    como:[alvo+"como você fiscaliza os maiores contratos da cidade, com medição, pagamento e prestação de contas publicados?",
+          alvo+"como o morador confere sua fiscalização sobre quem recebe o maior dinheiro contratado da cidade?"],
+    quanto:[alvo+"quanto já foi pago de fato aos oito maiores prestadores e quanto desse pagamento você cobrou com documento?",
+            alvo+"quanto dos R$ 77,1 milhões contratados com os maiores prestadores virou serviço medido e publicado?"],
+    quando:[alvo+"quando você cobra pelo nome o maior prestador da cidade, com prazo de resposta do Executivo?",
+            alvo+"quando a Câmara publica fiscal nomeado, medição e pagamento de cada contrato grande?"]
+   };
+  }else{
+   base="Os oito maiores prestadores concentram R$ 77,1 milhões, 57,8% dos R$ 133,4 milhões de valor contratado vigente no PNCP, e nenhum requerimento conferido cita qualquer um deles pelo nome empresarial exato, enquanto o caso ASAMAS tem 10 requerimentos citando a entidade pelo nome.";
+   perguntas={
+    porque:["Câmara de Jaguariúna, por que R$ 77,1 milhões em contratos vigentes estão com oito prestadores sem requerimento citando o nome exato de um deles, e quem fiscaliza cada um?",
+            "Câmara de Jaguariúna, por que contrato grande não tem fiscal nominal localizado enquanto o caso ASAMAS foi cobrado pelo nome 10 vezes?"],
+    como:["Câmara de Jaguariúna, como a fiscalização dos maiores contratos acontece, com medição, pagamento e prestação de contas publicados por contrato?",
+          "Câmara de Jaguariúna, como o morador sabe se o serviço do maior prestador foi entregue, qual é o documento de conferência?"],
+    quanto:["Câmara de Jaguariúna, quanto já foi pago de fato aos oito maiores prestadores, já que valor contratado vigente não é valor pago?",
+            "Câmara de Jaguariúna, quanto dos R$ 133,4 milhões contratados vigentes virou entrega medida, com pagamento publicado por contrato?"],
+    quando:["Câmara de Jaguariúna, quando cada contrato grande ganha fiscal nomeado e prestação de contas pública, com data e responsável?",
+            "Câmara de Jaguariúna, quando vencem e como serão renovados os contratos que concentram o dinheiro da cidade?"]
+   };
+  }
+ }
+
+ if(a.id==="contas"){
+  fonte={label:"Tribunal de Contas do Estado de São Paulo e Câmara Municipal de Jaguariúna",url:"https://www.tce.sp.gov.br/audesp/prestacao-de-contas?page=75",card:"Fonte oficial, Tribunal de Contas do Estado e Câmara"};
+  nums=[["2023","contas da Prefeitura aprovadas na Câmara"],["2024","sem julgamento final localizado"],["R$ 774 mi","orçamento municipal da LOA 2026"],["32,89%","pessoal sobre a receita, limite de 54%"]];
+  var papel=v?({"Jorge Fisioterapeuta":"preside a Comissão de Orçamento, Finanças e Contabilidade","Geruza Reis":"é vice presidente da Comissão de Orçamento, Finanças e Contabilidade","Rafael Blanco":"é secretário da Comissão de Orçamento, Finanças e Contabilidade","Ana Paula Espina":"assinou o Requerimento 325/2026 cobrando o Portal da Transparência do Município"}[v.urna]||"não tem voto nominal comparável nas contas localizado nesta coleta"):"";
+  if(!cidade){
+   base="As contas da Prefeitura de 2023 foram aprovadas na Câmara em abril de 2026, os exercícios de 2024 e 2025 seguem sem julgamento final localizado e gasto do orçamento ligado a "+local.nome+" com documento georreferenciado não foi localizado nesta coleta.";
+   perguntas={
+    porque:[alvo+"por que o orçamento de cerca de R$ 774 milhões não aparece ligado a "+local.nome+" em documento que o morador confira?",
+            alvo+"por que "+local.nome+" não tem número público do que recebeu do orçamento enquanto a Câmara vota as contas da cidade?"],
+    como:[alvo+"como o morador de "+local.nome+" acompanha para onde foi o orçamento e quais ressalvas do Tribunal de Contas foram cobradas?",
+          alvo+"como a Câmara mostra, rua por rua e bairro por bairro, o que o orçamento entregou em "+local.nome+"?"],
+    quanto:[alvo+"quanto do orçamento chegou de fato a "+local.nome+", com empenho, pagamento e entrega publicados?",
+            alvo+"quanto custou cada serviço entregue em "+local.nome+" e qual documento liga esse gasto à conta aprovada?"],
+    quando:[alvo+"quando as contas de 2024 ganham julgamento final e quando "+local.nome+" entra no mapa público do gasto?",
+            alvo+"quando a Câmara publica o gasto por bairro e por rua, com prazo e responsável pela base?"]
+   };
+  }else if(v){
+   base="As contas da Prefeitura de 2023 tiveram parecer favorável com ressalvas e aprovação na Câmara em abril de 2026, 2024 e 2025 seguem sem julgamento final localizado e "+v.urna+" "+papel+".";
+   perguntas={
+    porque:[alvo+"por que as contas de 2024 seguem sem julgamento final localizado e qual é a sua posição documentada sobre as ressalvas?",
+            alvo+"por que a Câmara vota orçamento de cerca de R$ 774 milhões sem fechar o julgamento das contas de 2024?"],
+    como:[alvo+"como você acompanha cada ressalva do Tribunal de Contas e onde o morador confere essa cobrança?",
+          alvo+"como seu voto nas contas e no orçamento fica registrado para o morador cobrar depois?"],
+    quanto:[alvo+"quanto do orçamento você já cobrou com documento, com empenho, pagamento e entrega nomeados?",
+            alvo+"quanto das ressalvas das contas já virou correção medida e publicada?"],
+    quando:[alvo+"quando as contas de 2024 e 2025 ganham julgamento final, com data e responsável pelo andamento?",
+            alvo+"quando sua posição sobre as contas fica pública em documento nominal, sem depender de discurso?"]
+   };
+  }else{
+   base="As contas da Prefeitura de 2023 tiveram parecer favorável com ressalvas do Tribunal de Contas e aprovação na Câmara em abril de 2026, enquanto os exercícios de 2024 e 2025 seguem sem julgamento final localizado em fonte primária nesta coleta.";
+   perguntas={
+    porque:["Câmara de Jaguariúna, por que as contas de 2024 seguem sem julgamento final localizado enquanto o orçamento votado é de cerca de R$ 774 milhões?",
+            "Câmara de Jaguariúna, por que conta aprovada com ressalvas não vem acompanhada de cobrança pública de cada apontamento?"],
+    como:["Câmara de Jaguariúna, como o cidadão acompanha as ressalvas do Tribunal de Contas até a correção, com documento e responsável?",
+          "Câmara de Jaguariúna, como cada vereador votou nas contas e no orçamento, onde está o registro nominal comparável?"],
+    quanto:["Câmara de Jaguariúna, quanto do orçamento de cerca de R$ 774 milhões virou entrega medida, com pagamento publicado por área e por bairro?",
+            "Câmara de Jaguariúna, quanto custou cada apontamento das contas e quanto já foi corrigido com documento?"],
+    quando:["Câmara de Jaguariúna, quando as contas de 2024 ganham julgamento final, com data, relator e responsável pelo andamento?",
+            "Câmara de Jaguariúna, quando os exercícios de 2024 e 2025 saem da espera e entram em julgamento público?"]
+   };
+  }
+ }
+
+ if(a.id==="homenagens"){
+  var nHomLocal=cidade?290:contaPergunta(function(it,idx){return it.g==="homenagens"&&citaLocalPergunta(it,local,idx);});
+  if(v){
+   nums=[[String(p.hom),"homenagens de "+v.urna],[String(p.fiscResp),"fiscalizações com resposta registrada"],[String(p.benBruto),p.benBruto===1?"lei de benefício vigente":"leis de benefício vigente"],[moeda(p.custo),"custo público estimado do mandato"]];
+   base=v.urna+" soma "+p.hom+" homenagens, "+p.fiscResp+" fiscalizações com resposta registrada e "+p.benBruto+(p.benBruto===1?" lei":" leis")+" de benefício vigente localizada"+(cidade?"":nHomLocal===0?", e nenhuma homenagem citando "+local.nome+" foi localizada na base":", e "+nHomLocal+(nHomLocal===1?" homenagem citando ":" homenagens citando ")+local.nome+(nHomLocal===1?" foi localizada":" foram localizadas")+" na base")+", enquanto a cidade soma 290 homenagens contra 6 leis de benefício direto vigente.";
+   perguntas={
+    porque:[alvo+"por que são "+p.hom+" homenagens contra "+p.fiscResp+" fiscalizações com resposta e "+p.benBruto+(p.benBruto===1?" lei":" leis")+" de benefício vigente "+localSobre+"?",
+            alvo+"por que homenagem anda mais rápido que lei de benefício e fiscalização com resposta no seu mandato?"],
+    como:[alvo+"como você escolhe quem homenageia e qual critério público separa reconhecimento de entrega para a cidade?",
+          alvo+"como o morador confere o que cada homenagem sua entregou de benefício duradouro "+localSobre+"?"],
+    quanto:[alvo+"quanto do custo estimado de "+moeda(p.custo)+" do seu mandato virou lei de benefício e fiscalização com resposta?",
+            alvo+"quanto tempo de sessão e de gabinete as "+p.hom+" homenagens consumiram, já que esse tempo não é mensurável nas pautas sem chute?"],
+    quando:[alvo+"quando seu mandato entrega a próxima lei de benefício vigente ou fiscalização com resposta "+localSobre+", com prazo?",
+            alvo+"quando homenagem vira entrega que dura no seu mandato, qual é a data e o documento?"]
+   };
+  }else{
+   nums=[["290","homenagens"],["6","leis de benefício direto vigente"],["62","projetos de lei de vereadores"],["mais de 48","homenagens por lei de benefício"]];
+   base="A cidade soma 290 homenagens e 6 leis de benefício direto vigente, mais de 48 homenagens por lei de benefício"+(cidade?"":nHomLocal===0?", e nenhuma homenagem citando "+local.nome+" foi localizada na base":", e "+nHomLocal+(nHomLocal===1?" homenagem citando ":" homenagens citando ")+local.nome+(nHomLocal===1?" foi localizada":" foram localizadas")+" na base")+", com tempo de sessão gasto em homenagem não mensurável nas pautas sem chute.";
+   perguntas={
+    porque:["Câmara de Jaguariúna, por que são 290 homenagens contra só 6 leis de benefício direto vigente "+localSobre+"?",
+            "Câmara de Jaguariúna, por que homenagem aprova fácil e lei que dura fica para depois?"],
+    como:["Câmara de Jaguariúna, como a Casa decide a pauta entre homenagem, fiscalização de contrato e lei de benefício?",
+          "Câmara de Jaguariúna, como o morador mede o benefício de cada homenagem aprovada "+localSobre+"?"],
+    quanto:["Câmara de Jaguariúna, quanto tempo e custo público as 290 homenagens consumiram, com número publicado e não estimado no chute?",
+            "Câmara de Jaguariúna, quanto de entrega duradoura saiu no mesmo período das 290 homenagens?"],
+    quando:["Câmara de Jaguariúna, quando a pauta inverte e lei de benefício com indicador passa na frente da homenagem?",
+            "Câmara de Jaguariúna, quando cada homenagem aprovada vem acompanhada de entrega medida para a cidade?"]
+   };
+  }
+ }
+
+ if(a.id==="viagens"){
+  fonte={label:"Câmara Municipal de Jaguariúna, relatórios de viagens e diárias",url:"https://www.jaguariuna.sp.leg.br/publicacoes?type=DIARIA",card:"Fonte oficial, Câmara de Jaguariúna"};
+  if(v){
+   var maiorViagem=p.trips.slice().sort(function(x,y){return y.v-x.v;})[0]||{};
+   nums=[[moeda(p.viagem),"viagens e diárias de "+v.urna],[String(p.viagensN),"viagens atribuídas"],[moeda(maiorViagem.v||0),"viagem mais cara atribuída"],[String(p.benBruto),p.benBruto===1?"lei de benefício vigente":"leis de benefício vigente"]];
+   var finalidadeViagem=v.urna==="Geruza Reis"&&maiorViagem.v>3000?"buscar recursos públicos para a cidade":
+    (maiorViagem.fim&&maiorViagem.fim.length<=110?limpar(maiorViagem.fim.toLowerCase()):"agenda registrada no relatório mensal de viagens");
+   base=v.urna+" soma "+moeda(p.viagem)+" em "+p.viagensN+" viagens atribuídas, a mais cara soma "+moeda(maiorViagem.v||0)+" para "+limpar(maiorViagem.dest||"destino não identificado")+" com finalidade registrada de "+finalidadeViagem+", e resultado posterior documentado não foi localizado na base conferida"+(cidade?"":", nem vínculo da viagem com "+local.nome)+".";
+   perguntas={
+    porque:[alvo+"por que a viagem de "+moeda(maiorViagem.v||0)+" para "+limpar(maiorViagem.dest||"fora da cidade")+" ainda não tem resultado documentado publicado "+localSobre+"?",
+            alvo+"por que finalidade registrada de viagem não vem acompanhada de convênio, emenda ou entrega posterior localizada?"],
+    como:[alvo+"como você comprova o resultado das suas viagens, com documento que o morador abra e confira?",
+          alvo+"como cada viagem sua vira recurso, documento ou serviço para Jaguariúna?"],
+    quanto:[alvo+"quanto voltou para Jaguariúna das viagens que somam "+moeda(p.viagem)+", incluindo "+moeda(maiorViagem.v||0)+" para "+limpar(maiorViagem.dest||"fora da cidade")+", e onde está o documento do resultado?",
+            alvo+"quanto recurso, convênio ou entrega cada viagem sua trouxe, com valor e documento nomeados?"],
+    quando:[alvo+"quando o resultado das suas viagens será publicado viagem por viagem, com prazo e responsável?",
+            alvo+"quando a viagem mais cara vira entrega documentada para a cidade?"]
+   };
+  }else{
+   nums=[["R$ 37.088","viagens e diárias atribuídas"],["134","viagens atribuídas"],["R$ 277","média por viagem atribuída"],["0","resultado posterior localizado na base"]];
+   base="Viagens e diárias atribuídas somam R$ 37.088 em 134 viagens nos relatórios conferidos, média de R$ 277 por viagem, e convênio, emenda, documento ou entrega posterior ligados a cada viagem não foram localizados na base conferida"+(cidade?"":", nem vínculo com "+local.nome)+".";
+   perguntas={
+    porque:["Câmara de Jaguariúna, por que 134 viagens somam R$ 37.088 sem resultado posterior localizado viagem por viagem "+localSobre+"?",
+            "Câmara de Jaguariúna, por que finalidade registrada de viagem é tratada como entrega se o resultado não aparece documentado?"],
+    como:["Câmara de Jaguariúna, como cada viagem vira recurso, documento ou serviço e onde o morador confere essa prova?",
+          "Câmara de Jaguariúna, como a Casa decide quem viaja, para onde e com qual meta pública de resultado?"],
+    quanto:["Câmara de Jaguariúna, quanto voltou para a cidade dos R$ 37.088 em viagens e diárias, com documento por viagem?",
+            "Câmara de Jaguariúna, quanto recurso cada viagem trouxe e quanto custou cada resultado comprovado?"],
+    quando:["Câmara de Jaguariúna, quando sai a prestação de resultado das 134 viagens, com data e responsável?",
+            "Câmara de Jaguariúna, quando viagem passa a exigir meta antes e prova depois, publicada para o morador?"]
+   };
+  }
+ }
+
+ if(a.id==="leis"){
+  fonte={label:"Câmara Municipal de Jaguariúna, leis e projetos de lei",url:"https://www.jaguariuna.sp.leg.br/publicacoes?type=LEI",card:"Fonte oficial, Câmara de Jaguariúna"};
+  var nomesLei={"PL 39/2025":"do Cordão de Girassol","PL 76/2025":"da telemedicina no município","PL 87/2025":"do crachá de identificação da pessoa com Alzheimer","PL 88/2025":"do atendimento prioritário a pessoas com Alzheimer","PL 28/2025":"da Campanha Check-up Geral das Mulheres","PL 34/2025":"do funcionamento das feiras de artesanato"};
+  if(v){
+   var leisDele=DERIVED.funnel.filter(function(f){return f.cl==="benefício"&&f.s==="vigente"&&f.a.indexOf(ver)>=0;});
+   var nomeLei=leisDele.length?(nomesLei[leisDele[0].c]||("de "+limpar(leisDele[0].n).toLowerCase())):"";
+   nums=[[String(p.pl),"projetos de lei de "+v.urna],[String(p.vigentes),p.vigentes===1?"lei vigente localizada":"leis vigentes localizadas"],[String(p.benBruto),p.benBruto===1?"lei de benefício vigente":"leis de benefício vigente"],[moeda(p.custo),"custo público estimado do mandato"]];
+   if(leisDele.length){
+    base=v.urna+" tem "+p.benBruto+(p.benBruto===1?" lei":" leis")+" de benefício vigente "+(p.benBruto===1?"localizada":"localizadas")+", incluindo a lei "+nomeLei+", e indicador público de pessoas atendidas ou resultado de antes e depois não foi localizado nas fontes consultadas"+(cidade?"":", nem recorte por "+local.nome)+".";
+    perguntas={
+     porque:[alvo+"por que a lei "+nomeLei+" ainda não tem indicador público de resultado localizado "+localSobre+"?",
+             alvo+"por que lei de benefício vigente não vem com número de pessoas atendidas publicado?"],
+     como:[alvo+"como a lei "+nomeLei+" é executada, com regulamentação, orçamento, responsável e fiscalização publicados?",
+           alvo+"como o morador usa de fato o direito criado pela lei "+nomeLei+" "+localSobre+"?"],
+     quanto:[alvo+"quantas pessoas foram atendidas pela lei "+nomeLei+" até agora "+localSobre+", com número oficial publicado?",
+             alvo+"quanto custou executar a lei "+nomeLei+" e quanto resultado foi medido desde que ela entrou em vigor?"],
+     quando:[alvo+"quando sai o primeiro indicador público da lei "+nomeLei+", com data e responsável pela publicação?",
+             alvo+"quando a lei "+nomeLei+" mostra resultado de antes e depois para o morador conferir?"]
+    };
+   }else{
+    base=v.urna+" soma "+p.pl+" projetos de lei, "+p.vigentes+" leis vigentes localizadas e nenhuma lei de benefício direto vigente localizada, com custo público estimado de "+moeda(p.custo)+" no mandato"+(cidade?"":", e nenhum vínculo de lei de benefício com "+local.nome+" foi localizado")+".";
+    perguntas={
+     porque:[alvo+"por que seu mandato ainda não tem lei de benefício direto vigente localizada "+localSobre+"?",
+             alvo+"por que projeto de lei não vira benefício que dura no seu mandato, onde ele para?"],
+     como:[alvo+"como você vai transformar proposta em lei de benefício executada, com comissão, sanção, orçamento e indicador?",
+           alvo+"como o morador acompanha o andamento dos seus "+p.pl+" projetos de lei até virar entrega?"],
+     quanto:[alvo+"quanto de benefício mensurável saiu do custo estimado de "+moeda(p.custo)+" do seu mandato até agora?",
+             alvo+"quantas pessoas foram atendidas por lei de sua autoria "+localSobre+", com número oficial?"],
+     quando:[alvo+"quando seu mandato entrega a primeira lei de benefício vigente com indicador público "+localSobre+"?",
+             alvo+"quando cada projeto seu ganha prazo público de comissão, plenário e sanção?"]
+    };
+   }
+  }else{
+   nums=[["62","projetos de lei de vereadores"],["17","leis vigentes localizadas"],["6","leis de benefício direto vigente"],["0","indicador público de resultado localizado"]];
+   base="Foram 62 projetos de lei de vereadores, 17 viraram lei vigente localizada e 6 são de benefício direto, sem indicador público de antes e depois localizado para nenhuma das 6 nas fontes consultadas"+(cidade?"":", nem recorte de resultado por "+local.nome)+".";
+   perguntas={
+    porque:["Câmara de Jaguariúna, por que 62 projetos de lei viraram só 6 leis de benefício direto vigente "+localSobre+"?",
+            "Câmara de Jaguariúna, por que lei de benefício não nasce com indicador, responsável e prazo de execução?"],
+    como:["Câmara de Jaguariúna, como cada lei de benefício é regulamentada, orçada e fiscalizada depois da sanção?",
+          "Câmara de Jaguariúna, como o morador confere se a lei vigente está funcionando "+localSobre+"?"],
+    quanto:["Câmara de Jaguariúna, quantas pessoas foram atendidas pelas 6 leis de benefício vigente, com número oficial por lei?",
+            "Câmara de Jaguariúna, quanto custou executar cada lei de benefício e quanto resultado foi medido?"],
+    quando:["Câmara de Jaguariúna, quando as 6 leis de benefício ganham indicador público de resultado, com data e responsável?",
+            "Câmara de Jaguariúna, quando projeto parado ganha prazo público de comissão, plenário, sanção e execução?"]
+   };
+  }
+ }
+
+ return {assuntoLabel:a.label,localLabel:cidade?"Cidade toda":local.nome,vereadorLabel:v?v.urna:"Todos os vereadores",
+  foto:v?foto(v):"",iniciais:v?v.urna:"",base:base,nums:nums,perguntas:perguntas,
+  fonteLabel:fonte.label,fonteUrl:fonte.url,fonteCard:fonte.card};
+}
+
+function gerarPergunta(avancar){
+ if(avancar)selPergunta.variante++;
+ else selPergunta.variante=0;
+ var fato=fatoPergunta();
+ var lista=fato.perguntas[selPergunta.tipo];
+ var pergunta=lista[selPergunta.variante%lista.length];
+ var tipoLabel=TIPOS_PERGUNTA.filter(function(t){return t[0]===selPergunta.tipo;})[0][1];
+ perguntaAtual={pergunta:pergunta,base:fato.base,nums:fato.nums,assuntoLabel:fato.assuntoLabel,
+  localLabel:fato.localLabel,vereadorLabel:fato.vereadorLabel,foto:fato.foto,iniciais:fato.iniciais,
+  fonteLabel:fato.fonteLabel,fonteUrl:fato.fonteUrl,fonteCard:fato.fonteCard,tipoLabel:tipoLabel};
+ document.getElementById("metaPergunta").innerHTML=
+  '<span class="tipoTag">'+esc(tipoLabel)+'</span><span>'+esc(fato.assuntoLabel)+'</span><span>'+esc(fato.localLabel)+'</span><span>'+esc(fato.vereadorLabel)+'</span>';
+ document.getElementById("textoPergunta").textContent=pergunta;
+ document.getElementById("basePergunta").innerHTML="<b>Base da pergunta.</b> "+esc(fato.base);
+ document.getElementById("fontePergunta").innerHTML="Fonte oficial, "+esc(fato.fonteLabel)+". Coleta de 21 de dezembro de 2026. "+
+  '<a href="'+esc(fato.fonteUrl)+'" target="_blank" rel="noopener">Abrir fonte oficial ↗</a>';
+ document.getElementById("statusPergunta").textContent="";
+}
+
+var EXEMPLOS_PERGUNTA=[
+ {titulo:"Contrato grande sem fiscal nominal",resumo:"Oito prestadores concentram R$ 77,1 milhões e nenhum requerimento cita o nome exato de um deles.",sel:{assunto:"contratos",local:0,vereador:-1,tipo:"porque"}},
+ {titulo:"Lei de benefício sem indicador",resumo:"Cordão de Girassol virou lei e a quantidade de pessoas atendidas não foi localizada.",sel:{assunto:"leis",local:0,vereador:1,tipo:"quanto"}},
+ {titulo:"Pedido repetido no bairro",resumo:"Avenida Rinaldi soma 11 pedidos repetidos e a solução documentada ainda não aparece.",sel:{assunto:"mobilidade",local:1,vereador:-1,tipo:"quando"}},
+ {titulo:"Homenagem contra fiscalização",resumo:"Rodriguinho soma 33 homenagens, 2 fiscalizações com resposta e nenhuma lei de benefício vigente localizada.",sel:{assunto:"homenagens",local:0,vereador:0,tipo:"porque"}},
+ {titulo:"Viagem sem resultado documentado",resumo:"Geruza Reis soma R$ 8.726 em viagens e o resultado posterior não foi localizado na base.",sel:{assunto:"viagens",local:0,vereador:9,tipo:"quanto"}},
+ {titulo:"Mobilidade pede e a lei não vem",resumo:"Mobilidade tem demanda registrada de 69,1 e nenhum projeto de lei no eixo.",sel:{assunto:"mobilidade",local:0,vereador:-1,tipo:"porque"}},
+ {titulo:"Contas de 2024 sem julgamento final",resumo:"Contas de 2023 foram aprovadas e 2024 segue sem julgamento final localizado.",sel:{assunto:"contas",local:0,vereador:-1,tipo:"quando"}}
+];
+
+(function montarPerguntas(){
+ document.getElementById("perguntaAssunto").innerHTML=ASSUNTOS.map(function(a){
+  return '<option value="'+a.id+'">'+esc(a.label)+'</option>';}).join("");
+ var locaisHtml='<option value="0">Cidade toda</option>';
+ locaisHtml+='<optgroup label="Ruas, avenidas e parques com pedido repetido">'+
+  LOCAIS_PERGUNTA.map(function(l,i){return l.tipo==="rep"?'<option value="'+i+'">'+esc(l.label)+'</option>':"";}).join("")+'</optgroup>';
+ locaisHtml+='<optgroup label="Bairros citados nas propostas">'+
+  LOCAIS_PERGUNTA.map(function(l,i){return l.tipo==="bairro"?'<option value="'+i+'">'+esc(l.label)+'</option>':"";}).join("")+'</optgroup>';
+ document.getElementById("perguntaLocal").innerHTML=locaisHtml;
+ document.getElementById("perguntaVereador").innerHTML='<option value="-1">Todos os vereadores, a Câmara</option>'+
+  VER.map(function(v,i){return '<option value="'+i+'">'+esc(v.urna)+" · "+esc(v.partido)+(v.cargo?" · "+esc(v.cargo):"")+'</option>';}).join("");
+ document.getElementById("perguntaTipos").innerHTML='<span class="tipoTitulo">Tipo de pergunta</span>'+
+  TIPOS_PERGUNTA.map(function(t){return '<button type="button" class="tipoBtn'+(t[0]===selPergunta.tipo?" on":"")+'" data-tipo-pergunta="'+t[0]+'" aria-pressed="'+(t[0]===selPergunta.tipo)+'">'+t[1]+'</button>';}).join("");
+ document.getElementById("exemplosPerguntas").innerHTML=EXEMPLOS_PERGUNTA.map(function(e,i){
+  return '<button type="button" class="exemplo" data-exemplo-pergunta="'+i+'"><span class="rotulo">Exemplo pronto</span><b>'+esc(e.titulo)+'</b><span>'+esc(e.resumo)+'</span></button>';}).join("");
+
+ function escolhasMudaram(){
+  document.getElementById("statusPergunta").textContent="Escolhas mudaram. Toque em Gerar pergunta difícil para atualizar a pergunta e a base.";
+  Array.prototype.forEach.call(document.querySelectorAll("[data-exemplo-pergunta]"),function(b){b.classList.remove("on");});
+ }
+ document.getElementById("perguntaAssunto").value=selPergunta.assunto;
+ document.getElementById("perguntaAssunto").addEventListener("change",function(e){selPergunta.assunto=e.target.value;escolhasMudaram();});
+ document.getElementById("perguntaLocal").addEventListener("change",function(e){selPergunta.local=Number(e.target.value);escolhasMudaram();});
+ document.getElementById("perguntaVereador").addEventListener("change",function(e){selPergunta.vereador=Number(e.target.value);escolhasMudaram();});
+ Array.prototype.forEach.call(document.querySelectorAll("[data-tipo-pergunta]"),function(b){
+  b.addEventListener("click",function(){
+   selPergunta.tipo=b.getAttribute("data-tipo-pergunta");
+   Array.prototype.forEach.call(document.querySelectorAll("[data-tipo-pergunta]"),function(x){
+    var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);});
+   escolhasMudaram();
+  });
+ });
+ Array.prototype.forEach.call(document.querySelectorAll("[data-exemplo-pergunta]"),function(b){
+  b.addEventListener("click",function(){
+   var e=EXEMPLOS_PERGUNTA[Number(b.getAttribute("data-exemplo-pergunta"))];
+   selPergunta.assunto=e.sel.assunto;selPergunta.local=e.sel.local;
+   selPergunta.vereador=e.sel.vereador;selPergunta.tipo=e.sel.tipo;
+   document.getElementById("perguntaAssunto").value=selPergunta.assunto;
+   document.getElementById("perguntaLocal").value=String(selPergunta.local);
+   document.getElementById("perguntaVereador").value=String(selPergunta.vereador);
+   Array.prototype.forEach.call(document.querySelectorAll("[data-tipo-pergunta]"),function(x){
+    var on=x.getAttribute("data-tipo-pergunta")===selPergunta.tipo;
+    x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);});
+   Array.prototype.forEach.call(document.querySelectorAll("[data-exemplo-pergunta]"),function(x){x.classList.toggle("on",x===b);});
+   gerarPergunta(false);
+   document.getElementById("textoPergunta").scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});
+  });
+ });
+ document.getElementById("gerarPergunta").addEventListener("click",function(){gerarPergunta(false);});
+ document.getElementById("gerarOutraPergunta").addEventListener("click",function(){gerarPergunta(true);});
+ document.getElementById("cardPergunta").addEventListener("click",function(){abreCard("pergunta-dificil",0);});
+ document.getElementById("copiarPergunta").addEventListener("click",function(){
+  if(!perguntaAtual)return;
+  var texto=perguntaAtual.pergunta+"\n\nBase da pergunta. "+perguntaAtual.base+
+   "\n\nFonte oficial, "+perguntaAtual.fonteLabel+", coleta de 21 de dezembro de 2026.\n"+SITE_PERGUNTA;
+  function feito(){document.getElementById("statusPergunta").textContent="Pergunta copiada com a base, a fonte e o link do Fiscaliza Jaguar.";}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(texto).then(feito,function(){fallback();});}
+  else fallback();
+  function fallback(){
+   var ta=document.createElement("textarea");ta.value=texto;document.body.appendChild(ta);ta.select();
+   try{document.execCommand("copy");feito();}
+   catch(e){document.getElementById("statusPergunta").textContent="Copie a pergunta e a base direto da caixa acima.";}
+   document.body.removeChild(ta);
+  }
+ });
+ gerarPergunta(false);
+})();
+
+/* card da pergunta difícil no mesmo gerador, com legenda própria */
+var dadosCardAntesPergunta=dadosCard;
+dadosCard=function(tipo,idx){
+ if(tipo!=="pergunta-dificil")return dadosCardAntesPergunta(tipo,idx);
+ var a=perguntaAtual;
+ return {titulo:"Pergunta difícil",sub:a.tipoLabel+" · "+a.assuntoLabel+" · "+a.localLabel+" · "+a.vereadorLabel,
+  foto:a.foto,iniciais:a.iniciais,pergunta:a.pergunta,nums:a.nums,
+  contraste:"Base da pergunta. "+a.base,link:a.fonteUrl,fonteCard:a.fonteCard,
+  legendaBase:a.vereadorLabel==="Todos os vereadores"?"Câmara de Jaguariúna":a.vereadorLabel,
+  perguntaDificil:a};
+};
+var legendaCardAntesPergunta=legendaCard;
+legendaCard=function(d){
+ if(!d.perguntaDificil)return legendaCardAntesPergunta(d);
+ var a=d.perguntaDificil,nome=d.legendaBase;
+ var abertura=tomAtual==="educada"?"Pode responder com documento?":
+  tomAtual==="prioridade"?"Prioridade em Jaguariúna.":
+  "A cidade quer uma resposta com documento.";
+ return abertura+" "+a.pergunta+" Base da pergunta. "+a.base+
+  " Fonte oficial, "+a.fonteLabel+", coleta de 21 de dezembro de 2026."+
+  " Veja os dados e monte a sua pergunta em "+SITE_PERGUNTA+
+  " #Jaguariuna #Transparencia #Fiscalizacao";
+};
+
+/* cards publicáveis da ASAMAS no mesmo gerador */
+var dadosCardAntesAsamas=dadosCard;
+dadosCard=function(tipo,idx){
+ if(tipo!=="asamas")return dadosCardAntesAsamas(tipo,idx);
+ var cards=[
+  {titulo:"ASAMAS",sub:"Linha do tempo do Contrato de Gestão 01/2019-SES",pergunta:"Contrato julgado irregular, vigência encerrada e rescisões não pagas. Quem fiscalizou e quem paga?",
+   nums:[["2019","contrato celebrado em 2 de janeiro"],["R$ 60 mi","valor registrado no Tribunal de Contas"],["31/12/2024","fim da vigência"],["2026","Câmara cobra o levantamento do passivo"]],
+   contraste:"Em 2024 o Tribunal Pleno negou os recursos contra a irregularidade do contrato. Em junho de 2025 a Prefeitura confirmou verbas rescisórias não pagas. Em novembro de 2026 a Câmara ainda pedia o levantamento completo.",
+   fonteCard:"Fonte oficial, Tribunal de Contas do Estado, Prefeitura e Câmara de Jaguariúna"},
+  {titulo:"Contrato e aditivos",sub:"ASAMAS no Hospital Walter Ferrari, Ambulatório e UPA",pergunta:"Quanto foi efetivamente repassado com todos os aditivos e onde estão as contas analisadas?",
+   nums:[["R$ 60 mi","valor inicial no Tribunal de Contas"],["R$ 540 mi","valor total com aditivos segundo o TCU"],["35","aditivos julgados irregulares"],["Não localizado","total efetivamente repassado"]],
+   contraste:"Irregularidade julgada não é prejuízo comprovado sozinha. O total repassado, as glosas, as retenções e as sanções precisam aparecer em documento público.",
+   fonteCard:"Fonte oficial, Tribunal de Contas do Estado, Tribunal de Contas da União e Câmara de Jaguariúna"},
+  {titulo:"Passivo trabalhista",sub:"ASAMAS e os trabalhadores da saúde de Jaguariúna",pergunta:"Quanto é o passivo, quantos processos existem, quem paga e qual é o cronograma?",
+   nums:[["Não localizado","número público consolidado do passivo"],["Não localizado","quantidade total de ações"],["Não pagas","verbas rescisórias em junho de 2025"],["326/2026","requerimento cobrando o levantamento"]],
+   contraste:"Nas fontes oficiais consultadas não foi localizado total fechado de ações, condenações, acordos, pagamentos, FGTS e INSS pendentes. Sem documento, número fechado seria chute.",
+   fonteCard:"Fonte oficial, Prefeitura e Câmara de Jaguariúna"},
+  {titulo:"Quem cobrou",sub:"Requerimentos sobre a ASAMAS na Câmara de Jaguariúna",pergunta:"Requerimento aprovado é começo. Quem acompanha até a resposta completa chegar?",
+   nums:[["10","requerimentos citando ASAMAS na base"],["2025","rescisões cobradas desde janeiro"],["2026","passivo cobrado em novembro"],["326/2026","Comissão de Saúde pede o levantamento"]],
+   contraste:"Zé Muniz e Graça Albaran cobraram as rescisões em 2025. Dr. Elcio voltou ao tema em agosto de 2026. Em novembro de 2026 vários vereadores e a Comissão de Saúde pediram contas, repasses, fiscalização e passivo.",
+   fonteCard:"Fonte oficial, Câmara Municipal de Jaguariúna"},
+  {titulo:"Pergunta difícil",sub:"Para os vereadores que deveriam fiscalizar a ASAMAS",pergunta:"Quanto é o passivo, quem paga, qual cronograma e qual vereador acompanha até a resposta?",
+   nums:[["Documento","planilha e processo a processo"],["Número","passivo separado por verba"],["Prazo","cronograma público de pagamento"],["Responsável","nome de quem acompanha"]],
+   contraste:"Sem acusar omissão individual sem prova. Quem fiscalizou mostra o documento. Quem ainda não tem a resposta diz o prazo e publica o resultado para o trabalhador conferir.",
+   fonteCard:"Fonte oficial, Câmara, Prefeitura e Tribunal de Contas do Estado"}
+ ];
+ var c=cards[idx]||cards[0];
+ c.link="https://fiscalizajaguar.github.io/fiscaliza-jaguar/#asamas";
+ c.legendaBase="ASAMAS em Jaguariúna";
+ c.asamasCard=true;
+ return c;
+};
+var legendaCardAntesAsamas=legendaCard;
+legendaCard=function(d){
+ if(!d.asamasCard)return legendaCardAntesAsamas(d);
+ var abertura=tomAtual==="educada"?"Pode responder com documento?":
+  tomAtual==="prioridade"?"Prioridade em Jaguariúna, trabalhador da saúde esperando resposta.":
+  "A cidade quer uma resposta com documento.";
+ var nums=d.nums.map(function(n){return n[0]+" "+n[1];}).join(", ");
+ return abertura+" "+d.pergunta+" Os dados oficiais mostram "+nums+". "+d.contraste+
+  " "+d.fonteCard+", coleta de 21 de dezembro de 2026."+
+  " Veja a linha do tempo, as fontes e os cards em https://fiscalizajaguar.github.io/fiscaliza-jaguar/"+
+  " #Jaguariuna #ASAMAS #Transparencia #Fiscalizacao";
+};
 </script>
 </body>
 </html>
