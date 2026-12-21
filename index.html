@@ -1037,14 +1037,54 @@ function legendaCard(d){
  return nome+", desde a posse os dados oficiais mostram "+nums+". "+d.pergunta+" A cidade quer saber o que dura desse trabalho. Marque o perfil aqui e cobre com documento. Dados oficiais no Fiscaliza Jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #Cobranca";
 }
 function quebra(ctx,texto,maxLargura){
- var palavras=texto.split(/\s+/),linhas=[],atual="";
- palavras.forEach(function(p){
-  var teste=atual?atual+" "+p:p;
-  if(ctx.measureText(teste).width>maxLargura&&atual){linhas.push(atual);atual=p;}
-  else atual=teste;
+ /* quebra por palavra e, em palavra ou endereço longo demais, por trecho,
+    preferindo cortar depois de barra, ponto, hífen ou sublinhado */
+ var linhas=[],atual="";
+ function empurra(){if(atual){linhas.push(atual);atual="";}}
+ function pedacos(palavra){
+  var partes=[];
+  while(ctx.measureText(palavra).width>maxLargura&&palavra.length>1){
+   var corte=1;
+   while(corte<palavra.length&&ctx.measureText(palavra.slice(0,corte+1)).width<=maxLargura)corte++;
+   var sep=-1;
+   for(var i=corte-1;i>=Math.floor(corte*0.4);i--){if("/._-?=&".indexOf(palavra[i])>=0){sep=i;break;}}
+   if(sep>0)corte=sep+1;
+   partes.push(palavra.slice(0,corte));
+   palavra=palavra.slice(corte);
+  }
+  if(palavra)partes.push(palavra);
+  return partes;
+ }
+ String(texto||"").split(/\s+/).filter(Boolean).forEach(function(p){
+  pedacos(p).forEach(function(parte){
+   var teste=atual?atual+" "+parte:parte;
+   if(ctx.measureText(teste).width>maxLargura&&atual){empurra();atual=parte;}
+   else atual=teste;
+  });
  });
- if(atual)linhas.push(atual);
- return linhas;
+ empurra();
+ return linhas.length?linhas:[""];
+}
+function blocoTexto(ctx,texto,peso,tamanho,largura,razaoLinha){
+ ctx.font=peso+" "+tamanho+"px Archivo, sans-serif";
+ var linhas=quebra(ctx,texto,largura),lh=Math.ceil(tamanho*(razaoLinha||1.25));
+ return {linhas:linhas,tamanho:tamanho,peso:peso,lh:lh,altura:linhas.length*lh};
+}
+function blocoAjustado(ctx,texto,peso,maximo,minimo,largura,maxLinhas,razaoLinha){
+ /* reduz a fonte até o texto caber no número de linhas desejado,
+    sem nunca cortar texto, se nem no mínimo couber usa todas as linhas */
+ var b=null,palavras=String(texto||"").split(/\s+/).filter(Boolean);
+ for(var t=Math.round(maximo);t>=Math.round(minimo);t-=2){
+  b=blocoTexto(ctx,texto,peso,t,largura,razaoLinha);
+  var palavraCabe=palavras.every(function(p){return ctx.measureText(p).width<=largura;});
+  if(b.linhas.length<=maxLinhas&&palavraCabe)return b;
+ }
+ return b;
+}
+function desenhaBloco(ctx,bloco,x,y,cor){
+ ctx.fillStyle=cor;ctx.font=bloco.peso+" "+bloco.tamanho+"px Archivo, sans-serif";ctx.textAlign="left";
+ bloco.linhas.forEach(function(l,i){ctx.fillText(l,x,y+bloco.tamanho+i*bloco.lh);});
+ return y+bloco.altura;
 }
 function fonteAjustada(ctx,texto,peso,tamanho,maxLargura,minimo){
  var t=tamanho;
@@ -1066,50 +1106,104 @@ function desenhaCard(){
  var cv=document.getElementById("cardCanvas");cv.width=W;cv.height=H;
  var ctx=cv.getContext("2d");
  ctx.fillStyle="#ffffff";ctx.fillRect(0,0,W,H);
- ctx.fillStyle="#e8210c";ctx.fillRect(0,0,W,Math.round(H*0.018));
- var margem=Math.round(W*0.07),topo=formatoAtual==="story"?Math.round(H*0.11):Math.round(H*0.06);
- var y=topo;
- ctx.fillStyle="#101418";ctx.textAlign="left";
- ctx.font="900 "+Math.round(W*0.032)+"px Archivo, sans-serif";
- ctx.fillText("FISCALIZA JAGUAR",margem,y);y+=Math.round(H*0.035);
- var fotoTam=formatoAtual==="wide"?170:230;
- if(cardAtual.foto||cardAtual.foto2){
-  desenhaFoto(ctx,cardAtual.img,margem,y,fotoTam,cardAtual.iniciais);
-  if(cardAtual.foto2)desenhaFoto(ctx,cardAtual.img2,margem+fotoTam+24,y,fotoTam,cardAtual.titulo);
-  y+=fotoTam+Math.round(H*0.03);
+ ctx.fillStyle="#e8210c";ctx.fillRect(0,0,W,Math.round(H*0.014));
+
+ /* medidas base por formato, tudo é medido antes de desenhar e a escala
+    cai até o conteúdo inteiro caber acima do rodapé reservado */
+ var base=formatoAtual==="wide"
+  ?{margem:72,topo:44,fundo:36,marca:30,foto:128,titulo:66,sub:27,pergunta:39,valor:50,rotulo:23,contraste:27,qr:104,colunas:4}
+  :formatoAtual==="story"
+  ?{margem:76,topo:196,fundo:186,marca:34,foto:216,titulo:94,sub:32,pergunta:47,valor:72,rotulo:27,contraste:30,qr:140,colunas:2}
+  :{margem:72,topo:60,fundo:44,marca:32,foto:164,titulo:86,sub:30,pergunta:42,valor:64,rotulo:25,contraste:28,qr:132,colunas:2};
+ var margem=base.margem,largura=W-margem*2;
+
+ /* rodapé medido primeiro, com altura dinâmica e espaço do QR reservado,
+    para número, fonte, data, marca, QR e endereço nunca se encavalarem */
+ var qrTam=base.qr,larguraRodape=largura-qrTam-40;
+ var fonteBloco=blocoTexto(ctx,"Fonte oficial, Câmara de Jaguariúna e PNCP","800",25,larguraRodape,1.3);
+ var coletaBloco=blocoTexto(ctx,"Coleta de 21 de dezembro de 2026 · Fiscaliza Jaguar","600",23,larguraRodape,1.3);
+ var linkBloco=blocoTexto(ctx,cardAtual.link.replace("https://",""),"600",23,larguraRodape,1.3);
+ var rodapeAltura=Math.max(qrTam+16,fonteBloco.altura+coletaBloco.altura+linkBloco.altura);
+ var rodapeTopo=H-base.fundo-rodapeAltura;
+ var disponivel=rodapeTopo-30-base.topo;
+
+ function plano(s){
+  var gap=Math.round(26*s),fotoTam=Math.round(base.foto*s);
+  var fotos=(cardAtual.foto?1:0)+(cardAtual.foto2?1:0);
+  var tituloX=margem+(fotos?fotos*fotoTam+(fotos-1)*18+34:0);
+  var tituloLargura=W-margem-tituloX;
+  var titulo=blocoAjustado(ctx,cardAtual.titulo,"900",base.titulo*s,Math.max(32,base.titulo*s*0.5),tituloLargura,3,1.08);
+  var sub=blocoAjustado(ctx,cardAtual.sub,"700",base.sub*s,Math.max(20,base.sub*s*0.72),tituloLargura,3,1.3);
+  var cabeca=Math.max(fotos?fotoTam:0,titulo.altura+10+sub.altura);
+  var pergunta=blocoAjustado(ctx,cardAtual.pergunta,"900",base.pergunta*s,Math.max(24,base.pergunta*s*0.68),largura,formatoAtual==="wide"?3:4,1.22);
+  var colunas=base.colunas,gapCol=18;
+  var colW=(largura-gapCol*(colunas-1))/colunas,pad=Math.max(16,Math.round(22*s));
+  var celulas=cardAtual.nums.map(function(n){
+   var valor=blocoAjustado(ctx,n[0],"900",base.valor*s,Math.max(22,base.valor*s*0.45),colW-pad*2,formatoAtual==="wide"?3:2,1.08);
+   var rotulo=blocoTexto(ctx,n[1],"700",Math.round(base.rotulo*s),colW-pad*2,1.3);
+   return {valor:valor,rotulo:rotulo,altura:pad+valor.altura+8+rotulo.altura+pad};
+  });
+  var linhasNums=Math.ceil(celulas.length/colunas),alturaLinha=0;
+  celulas.forEach(function(c){alturaLinha=Math.max(alturaLinha,c.altura);});
+  var numsAltura=linhasNums*alturaLinha+(linhasNums-1)*gapCol;
+  var contraste=blocoTexto(ctx,cardAtual.contraste,"600",Math.round(base.contraste*s),largura,1.32);
+  var marcaAltura=Math.ceil(base.marca*s*1.25);
+  var altura=marcaAltura+gap+cabeca+gap+pergunta.altura+gap+numsAltura+gap+contraste.altura;
+  return {s:s,gap:gap,fotoTam:fotoTam,fotos:fotos,tituloX:tituloX,titulo:titulo,sub:sub,cabeca:cabeca,
+   pergunta:pergunta,colunas:colunas,gapCol:gapCol,colW:colW,pad:pad,celulas:celulas,
+   alturaLinha:alturaLinha,numsAltura:numsAltura,contraste:contraste,marcaAltura:marcaAltura,altura:altura};
  }
- var tSize=fonteAjustada(ctx,cardAtual.titulo,"900",formatoAtual==="wide"?76:104,W-margem*2,40);
- quebra(ctx,cardAtual.titulo,W-margem*2).slice(0,3).forEach(function(l){y+=tSize;ctx.fillText(l,margem,y);y+=8;});
- ctx.fillStyle="#5a666f";ctx.font="700 "+Math.round(W*0.03)+"px Archivo, sans-serif";
- quebra(ctx,cardAtual.sub,W-margem*2).slice(0,2).forEach(function(l){y+=Math.round(W*0.042);ctx.fillText(l,margem,y);});
- y+=Math.round(H*0.028);
- ctx.fillStyle="#e8210c";ctx.font="900 "+Math.round(W*(formatoAtual==="wide"?0.034:0.044))+"px Archivo, sans-serif";
- quebra(ctx,cardAtual.pergunta,W-margem*2).slice(0,4).forEach(function(l){y+=Math.round(W*0.055);ctx.fillText(l,margem,y);});
- y+=Math.round(H*0.035);
- var colW=(W-margem*2-24)/2,rowH=formatoAtual==="wide"?150:210;
+ var p=null,escalaMax=formatoAtual==="story"?1.22:1.08;
+ for(var s=escalaMax;s>=0.46;s-=0.02){p=plano(s);if(p.altura<=disponivel)break;}
+ /* sobra vira respiro entre os blocos, sem empurrar nada para o rodapé */
+ var sobra=Math.max(0,disponivel-p.altura);
+ var respiro=Math.min(Math.floor(sobra/4),formatoAtual==="story"?96:52);
+
+ var y=base.topo;
+ ctx.fillStyle="#101418";ctx.textAlign="left";
+ ctx.font="900 "+Math.round(base.marca*p.s)+"px Archivo, sans-serif";
+ ctx.fillText("FISCALIZA JAGUAR",margem,y+Math.round(base.marca*p.s));
+ y+=p.marcaAltura+p.gap+respiro;
+ if(p.fotos){
+  desenhaFoto(ctx,cardAtual.img,margem,y,p.fotoTam,cardAtual.iniciais);
+  if(cardAtual.foto2)desenhaFoto(ctx,cardAtual.img2,margem+p.fotoTam+18,y,p.fotoTam,cardAtual.titulo);
+ }
+ var tituloY=y+Math.max(0,Math.round((p.cabeca-(p.titulo.altura+10+p.sub.altura))/2));
+ tituloY=desenhaBloco(ctx,p.titulo,p.tituloX,tituloY,"#101418");
+ desenhaBloco(ctx,p.sub,p.tituloX,tituloY+10,"#5a666f");
+ y+=p.cabeca+p.gap+respiro;
+ y=desenhaBloco(ctx,p.pergunta,margem,y,"#e8210c");
+ y+=p.gap+respiro;
  cardAtual.nums.forEach(function(n,i){
-  var x=margem+(i%2)*(colW+24),yy=y+Math.floor(i/2)*(rowH+18);
-  ctx.fillStyle="#0c141c";ctx.beginPath();ctx.roundRect(x,yy,colW,rowH,24);ctx.fill();
-  ctx.fillStyle="#ffffff";
-  var ns=fonteAjustada(ctx,n[0],"900",formatoAtual==="wide"?52:72,colW-44,28);
-  ctx.fillText(n[0],x+24,yy+Math.round(rowH*0.48));
-  ctx.fillStyle="#c7d2db";ctx.font="700 "+Math.round(W*0.024)+"px Archivo, sans-serif";
-  quebra(ctx,n[1],colW-44).slice(0,3).forEach(function(l,j){ctx.fillText(l,x+24,yy+Math.round(rowH*0.48)+38+j*34);});
+  var x=margem+(i%p.colunas)*(p.colW+p.gapCol);
+  var yy=y+Math.floor(i/p.colunas)*(p.alturaLinha+p.gapCol);
+  var celula=p.celulas[i];
+  ctx.fillStyle="#0c141c";ctx.beginPath();
+  if(ctx.roundRect)ctx.roundRect(x,yy,p.colW,p.alturaLinha,22);else ctx.rect(x,yy,p.colW,p.alturaLinha);
+  ctx.fill();
+  var cy=desenhaBloco(ctx,celula.valor,x+p.pad,yy+p.pad,"#ffffff");
+  desenhaBloco(ctx,celula.rotulo,x+p.pad,cy+8,"#c7d2db");
  });
- y+=rowH*2+18+Math.round(H*0.03);
- ctx.fillStyle="#33404a";ctx.font="600 "+Math.round(W*0.027)+"px Archivo, sans-serif";
- quebra(ctx,cardAtual.contraste,W-margem*2).slice(0,formatoAtual==="wide"?3:6).forEach(function(l){y+=Math.round(W*0.04);ctx.fillText(l,margem,y);});
- var rodapeY=H-(formatoAtual==="story"?Math.round(H*0.09):Math.round(H*0.055));
- ctx.fillStyle="#101418";ctx.font="800 "+Math.round(W*0.024)+"px Archivo, sans-serif";
- ctx.fillText("Fonte oficial, Câmara de Jaguariúna e PNCP",margem,rodapeY);
- ctx.fillStyle="#5a666f";ctx.font="600 "+Math.round(W*0.022)+"px Archivo, sans-serif";
- ctx.fillText("Coleta de 21 de dezembro de 2026 · Fiscaliza Jaguar",margem,rodapeY+Math.round(W*0.036));
- ctx.fillText(cardAtual.link.replace("https://",""),margem,rodapeY+Math.round(W*0.068));
+ y+=p.numsAltura+p.gap+respiro;
+ desenhaBloco(ctx,p.contraste,margem,y,"#33404a");
+
+ /* rodapé dentro da faixa reservada, QR alinhado à direita sem tocar no texto */
+ ctx.strokeStyle="#e3e8ec";ctx.lineWidth=2;ctx.beginPath();
+ ctx.moveTo(margem,rodapeTopo-20);ctx.lineTo(W-margem,rodapeTopo-20);ctx.stroke();
+ var ry=rodapeTopo;
+ ry=desenhaBloco(ctx,fonteBloco,margem,ry,"#101418");
+ ry=desenhaBloco(ctx,coletaBloco,margem,ry,"#5a666f");
+ desenhaBloco(ctx,linkBloco,margem,ry,"#5a666f");
  if(window.QRCode){
   var qrBox=document.createElement("div");
-  try{new QRCode(qrBox,{text:cardAtual.link,width:180,height:180,correctLevel:QRCode.CorrectLevel.M});
+  try{new QRCode(qrBox,{text:cardAtual.link,width:220,height:220,correctLevel:QRCode.CorrectLevel.M});
    var qi=qrBox.querySelector("img")||qrBox.querySelector("canvas");
-   if(qi){var qs=formatoAtual==="wide"?120:160;ctx.drawImage(qi,W-margem-qs,rodapeY-qs+40,qs,qs);}
+   if(qi){
+    var qx=W-margem-qrTam,qy=H-base.fundo-qrTam;
+    ctx.fillStyle="#ffffff";ctx.fillRect(qx-8,qy-8,qrTam+16,qrTam+16);
+    ctx.strokeStyle="#e3e8ec";ctx.lineWidth=2;ctx.strokeRect(qx-8,qy-8,qrTam+16,qrTam+16);
+    ctx.drawImage(qi,qx,qy,qrTam,qrTam);
+   }
   }catch(e){}
  }
  document.getElementById("legendaCard").value=legendaCard(cardAtual);
