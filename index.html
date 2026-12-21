@@ -235,6 +235,45 @@ details{margin-top:12px}
 summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
 @media (max-width:900px){.grid3,.semaforo{grid-template-columns:1fr 1fr}.rankhead{display:none}.rankline{grid-template-columns:38px 1.4fr repeat(3,.7fr)}.rankline .hideM{display:none}.cardgen{grid-template-columns:1fr}}
 @media (max-width:600px){.grid2,.grid3,.semaforo,.podio{grid-template-columns:1fr}.barrow{grid-template-columns:120px 1fr 52px}.rankline{grid-template-columns:34px 1.3fr repeat(2,.65fr);padding:14px}.rankline .hideS{display:none}.modalbox{padding:18px 14px}}
+.crosshead{margin-top:38px;border-top:4px solid #101418;padding-top:22px}
+.crosshead h3,.report h3{font-size:clamp(25px,4vw,36px);font-weight:900;letter-spacing:-.025em;line-height:1.12;margin:0 0 12px}
+.crosshead p,.report p{color:#3d484f;font-size:16.5px;line-height:1.68}
+.crosslist{border-top:1.5px solid #101418;margin-top:20px}
+.crossrow{display:grid;grid-template-columns:44px minmax(0,1.35fr) minmax(150px,.75fr) minmax(150px,.75fr);gap:16px;align-items:center;padding:17px 2px;border-bottom:1px solid #e3e8ec}
+.crossrow .pos{font-size:24px;font-weight:900}
+.crossrow h4{margin:0 0 5px;font-size:18px;font-weight:900;line-height:1.3}
+.crossrow p{margin:0;color:#5a666f;font-size:14.5px;line-height:1.55}
+.crossrow .valor2{font-size:21px;font-weight:900;line-height:1.2;font-variant-numeric:tabular-nums}
+.crossrow .valor2 span{display:block;color:#5a666f;font-size:13px;font-weight:700;margin-top:4px;line-height:1.4}
+.crossrow a{font-weight:900;text-decoration:none}
+.status{display:inline-block;background:#101418;color:#fff;border-radius:999px;padding:7px 11px;font-size:12.5px;font-weight:900;line-height:1.3}
+.status.redbg{background:#e8210c}
+.finding{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid #e3e8ec}
+.finding .num2{font-size:42px;font-weight:900;line-height:1;color:#e8210c}
+.finding h4{margin:0 0 7px;font-size:20px;font-weight:900;line-height:1.3}
+.finding p{margin:0}
+.report{border-top:10px solid #e8210c;padding-top:34px}
+.reportseal{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;background:#101418;color:#fff;border-radius:999px;padding:10px 16px;font-weight:900;font-size:14px;line-height:1.35}
+.reportseal .dot{background:#e8210c}
+.reportintro{font-size:clamp(20px,3vw,27px);line-height:1.5;color:#20262c;max-width:880px}
+.reportblock{margin-top:42px}
+.reportblock>h3{border-top:3px solid #101418;padding-top:20px}
+.methodgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.methodgrid .mini{padding:16px 0}
+.methodgrid .mini b{font-size:16px}
+.methodgrid .mini p{margin:5px 0 0;font-size:15px}
+.sourcegrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.source{border:1.5px solid #e3e8ec;border-radius:18px;padding:20px;background:#fff}
+.source h4{margin:0 0 8px;font-size:18px;font-weight:900;line-height:1.3}
+.source p{margin:0 0 12px;font-size:15px}
+.source a{font-weight:900;text-decoration:none;overflow-wrap:anywhere}
+.conclusion{background:#0c141c;color:#fff;border-radius:24px;padding:30px;margin-top:22px}
+.conclusion h3{color:#fff;margin-top:0}
+.conclusion p{color:#e7edf2;font-size:18px}
+.conclusion strong{color:#fff}
+.reportfoot{border-top:1.5px solid #e3e8ec;margin-top:38px;padding-top:24px;color:#5a666f;font-size:14.5px;line-height:1.7}
+.reportfoot .marca{font-weight:900;color:#101418;font-size:17px}
+@media (max-width:820px){.crossrow{grid-template-columns:38px minmax(0,1fr);gap:12px}.crossrow .valor2,.crossrow .acao{grid-column:2}.methodgrid,.sourcegrid{grid-template-columns:1fr}.finding{grid-template-columns:42px minmax(0,1fr);gap:12px}.finding .num2{font-size:32px}.conclusion{padding:22px 20px}}
 </style>
 </head>
 <body>
@@ -425,6 +464,80 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
   </div>
 </section>
 
+<section id="cruzamentos">
+  <div class="eyebrow">Cruzamentos com dados acessíveis e apuráveis</div>
+  <h2>Onde o dinheiro, o pedido e a entrega se encontram</h2>
+  <p class="lede">Cada cruzamento abaixo usa vínculo documental localizado em fonte oficial. Nome exato, local exato, número publicado ou regra escrita. Quando a fonte não entrega o vínculo, o item entra como limite e próximo dado a procurar, nunca como número inventado.</p>
+  <div class="grid3">
+    <div class="box dark"><div class="bignum">57,8%</div><p>do valor contratado vigente está concentrado nos oito maiores prestadores. São R$ 77,1 milhões de R$ 133,4 milhões no PNCP.</p></div>
+    <div class="box"><div class="bignum red">3 de 27</div><p>locais com pedido repetido têm contrato do recorte citando o local exato no objeto. Nos três casos, a finalidade do contrato não prova solução do pedido.</p></div>
+    <div class="box"><div class="bignum">R$ 11.003</div><p>de custo público estimado por ponto do índice de entrega mensurável. A conta soma R$ 4,225 milhões estimados e 384 pontos dos 13 mandatos.</p></div>
+  </div>
+
+  <div class="crosshead">
+    <h3>Contrato grande sem fiscal nominal localizado</h3>
+    <p>A base completa do PNCP tinha 1.102 contratos e empenhos vigentes em 21 de dezembro de 2026, somando R$ 133.400.457 de valor contratado vigente. A lista detalhada desta página reúne os 114 maiores valores, R$ 128,3 milhões ou 96,1% do total. Nos 1.892 itens conferidos da Câmara, nenhum requerimento cita pelo nome empresarial exato qualquer um dos oito maiores prestadores vigentes.</p>
+    <p>Isso não prova ausência de fiscalização por tema, comissão, audiência ou conversa fora do registro. Prova uma lacuna nominal verificável. O contraste é o caso ASAMAS, com 10 requerimentos citando a entidade pelo nome na mesma base, embora o contrato de gestão seja histórico e não faça parte dos maiores vigentes atuais.</p>
+    <div class="crosslist">
+      <article class="crossrow"><span class="pos">1</span><div><h4>Cadre Engenharia Ltda</h4><p>Água, esgoto e meio ambiente. Dois contratos vigentes somados no ranking de prestadores.</p></div><div class="valor2">R$ 18.200.000<span>13,6% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/658" target="_blank" rel="noopener">Abrir maior contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">2</span><div><h4>Consorcio Pontes Rio Camanducaia</h4><p>Obras e serviços urbanos. Pontes sobre o Rio Camanducaia e revestimento das margens.</p></div><div class="valor2">R$ 15.230.000<span>11,4% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/730" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">3</span><div><h4>Instituto Educacional Jaguary Ltda</h4><p>Saúde e locação de imóvel. Quatro contratos vigentes somados no ranking de prestadores.</p></div><div class="valor2">R$ 10.354.950<span>7,8% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/1003" target="_blank" rel="noopener">Abrir maior contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">4</span><div><h4>For-Go Tech Ltda</h4><p>Administração e tecnologia. Software para geração e liquidação de guias.</p></div><div class="valor2">R$ 7.649.612<span>5,7% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2025/1366" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">5</span><div><h4>Banco Santander (Brasil) S.A.</h4><p>Administração e tecnologia. Seleção de instituição financeira para serviço municipal.</p></div><div class="valor2">R$ 7.300.010<span>5,5% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2025/1117" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">6</span><div><h4>Soberana Servicos De Refeicao E Comercio Ltda</h4><p>Alimentação e merenda. Fornecimento contínuo de refeições completas.</p></div><div class="valor2">R$ 7.221.973<span>5,4% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/232" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">7</span><div><h4>Consorcio Cn Jaguariuna</h4><p>Água, esgoto e meio ambiente. Eficiência energética e modernização elétrica.</p></div><div class="valor2">R$ 6.931.954<span>5,2% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2025/1399" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></p></div></article>
+      <article class="crossrow"><span class="pos">8</span><div><h4>M. I. Bardella Ltda</h4><p>Obras e serviços urbanos. Coberturas metálicas de quadras poliesportivas em escolas.</p></div><div class="valor2">R$ 4.182.755<span>3,1% do valor vigente</span></div><div class="acao"><span class="status redbg">Sem requerimento com nome exato</span><p><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/978" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></p></div></article>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="box"><h3>Concentração por área e modalidade</h3><p>Água, esgoto e meio ambiente concentra 24,8% do valor vigente. Obras e serviços urbanos concentra 23,7%, saúde 19,2% e administração, tecnologia e publicidade 17,2%. No recorte dos 114 maiores contratos, modalidade outra ou não identificada soma 31,5% do valor, concorrência 30,5%, pregão 23,3%, inexigibilidade 9,0% e dispensa ou contratação direta 5,5%. A modalidade foi lida do processo e do objeto publicados.</p></div>
+    <div class="box"><h3>Aditivo e pagamento seguem sem base comparável</h3><p>A consulta ao PNCP usada nesta coleta não entregou aditivo estruturado por contrato. Por isso não existe ranking honesto de aumento por aditivo nesta página. Empenhado, liquidado, pago, medição e prestação de contas por contrato também não foram localizados em fonte oficial acessível. Valor contratado vigente não é valor pago e ausência de prestação localizada não prova irregularidade.</p></div>
+  </div>
+
+  <div class="crosshead">
+    <h3>Lei vigente sem indicador público de execução localizado</h3>
+    <p>Dos 62 projetos de lei de vereadores, 17 viraram lei vigente localizada e 6 são de benefício direto. Para nenhuma das 6 foi localizado indicador público de antes e depois nas fontes oficiais consultadas. Impacto nesta página é potencial desenhado na lei, não resultado medido na vida do morador.</p>
+    <div class="crosslist">
+      <article class="crossrow"><span class="pos">1</span><div><h4>Cordão de Girassol</h4><p>Ana Paula Espina. Lei nº 3.026, de 1 de julho de 2025, com alteração posterior localizada.</p></div><div class="valor2">Impacto 9 de 12<span>Quantidade de cordões ou crachás entregues não localizada</span></div><div class="acao"><a href="https://jaguariuna.sp.leg.br/publicacoes/projeto-de-lei-no-03925-W9_-y0" target="_blank" rel="noopener">Abrir projeto na Câmara ↗</a></div></article>
+      <article class="crossrow"><span class="pos">2</span><div><h4>Telemedicina no município</h4><p>Ana Paula Espina. A Prefeitura já divulgava telemedicina e atendimento on-line antes da lei de 2025.</p></div><div class="valor2">Impacto 9 de 12<span>Atendimentos posteriores atribuíveis à lei não localizados</span></div><div class="acao"><a href="https://municipio.jaguariuna.sp.gov.br/noticias/saude/2771/" target="_blank" rel="noopener">Ver divulgação anterior da Prefeitura ↗</a></div></article>
+      <article class="crossrow"><span class="pos">3</span><div><h4>Crachá de identificação da pessoa com Alzheimer</h4><p>Zé Muniz. Lei vigente localizada no funil de projetos.</p></div><div class="valor2">Impacto 7 de 12<span>Crachás emitidos e pessoas atendidas não localizados</span></div><div class="acao"><a href="https://jaguariuna.sp.leg.br/vereadores/jose-muniz" target="_blank" rel="noopener">Abrir ficha do autor na Câmara ↗</a></div></article>
+      <article class="crossrow"><span class="pos">4</span><div><h4>Atendimento prioritário a pessoas com Alzheimer</h4><p>Zé Muniz. Lei vigente localizada no funil de projetos.</p></div><div class="valor2">Impacto 9 de 12<span>Protocolo, fiscalização e atendimentos não localizados</span></div><div class="acao"><a href="https://jaguariuna.sp.leg.br/vereadores/jose-muniz" target="_blank" rel="noopener">Abrir ficha do autor na Câmara ↗</a></div></article>
+      <article class="crossrow"><span class="pos">5</span><div><h4>Campanha Check-up Geral das Mulheres</h4><p>Graça Albaran. Veto derrubado pela Câmara e número da lei não localizado na fonte consultada.</p></div><div class="valor2">Impacto 7 de 12<span>Campanha realizada e exames feitos não localizados</span></div><div class="acao"><a href="https://jaguariuna.sp.leg.br/publicacoes/projeto-de-lei-no-02825-raAeUE" target="_blank" rel="noopener">Abrir projeto na Câmara ↗</a></div></article>
+      <article class="crossrow"><span class="pos">6</span><div><h4>Funcionamento das feiras de artesanato</h4><p>Paula Savioli. Lei nº 3.044, de 7 de outubro de 2025. A FEART já existia desde 2005 segundo a Prefeitura.</p></div><div class="valor2">Impacto 8 de 12<span>Efeito incremental da lei sobre feirantes e renda não localizado</span></div><div class="acao"><a href="https://jaguariuna.sp.leg.br/publicacoes/projeto-de-lei-no-03425-QKNUCM" target="_blank" rel="noopener">Abrir projeto na Câmara ↗</a></div></article>
+    </div>
+  </div>
+
+  <div class="crosshead">
+    <h3>Rua e parque com pedido repetido cruzados com contrato no mesmo local</h3>
+    <p>Foram 133 pedidos repetidos em 27 locais. Apenas Parque Santa Maria, Parque Serra Dourada e Rua Amazonas aparecem pelo nome exato no objeto de contratos do recorte dos maiores valores. Os outros 24 locais não têm objeto exato localizado nesse recorte. Contrato genérico de manutenção pode não citar a rua, então ausência no objeto não prova ausência de gasto.</p>
+    <div class="crosslist">
+      <article class="crossrow"><span class="pos">9</span><div><h4>Parque Santa Maria</h4><p>Nove pedidos repetidos, com banheiros, brinquedos, sinalização e feira entre os temas. Dois contratos de shows do Carnaval de 2027 citam o parque e somam R$ 280.000.</p></div><div class="valor2">R$ 280.000<span>Shows contratados, sem prova de solução dos pedidos</span></div><div class="acao"><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/1133" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></div></article>
+      <article class="crossrow"><span class="pos">5</span><div><h4>Parque Serra Dourada</h4><p>Cinco pedidos repetidos sobre playground, calçada, quadras, pista, campo e iluminação. Um contrato de salva-vidas cita o parque junto com outro centro de lazer.</p></div><div class="valor2">R$ 198.999,96<span>Valor compartilhado entre dois locais, sem rateio localizado</span></div><div class="acao"><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/94" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></div></article>
+      <article class="crossrow"><span class="pos">4</span><div><h4>Rua Amazonas</h4><p>Quatro pedidos repetidos ligados à saúde e ao acesso. Um pedido cita vagas em frente à Secretaria Municipal de Saúde na Rua Amazonas, 504. O contrato de sublocação do imóvel no mesmo endereço soma R$ 2.400.000.</p></div><div class="valor2">R$ 2.400.000<span>Mesmo endereço, finalidade diferente do pedido de vagas</span></div><div class="acao"><a href="https://pncp.gov.br/app/contratos/46410866000171/2026/563" target="_blank" rel="noopener">Abrir contrato no PNCP ↗</a></div></article>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:22px">
+    <div class="box"><h3>Custo estimado por entrega duradoura</h3><p>O custo público estimado dos 13 mandatos soma R$ 4.225.280 até a coleta. Quatro vereadores têm lei de benefício vigente localizada. Nesse grupo, o custo estimado por lei vai de R$ 161.116 com Zé Muniz e R$ 162.125 com Ana Paula Espina até R$ 324.013 com Paula Savioli e R$ 324.294 com Graça Albaran. Nove vereadores não têm lei de benefício vigente localizada, então custo por lei não é calculável para eles. A conta reparte o custo do mandato inteiro e não é preço de uma lei.</p></div>
+    <div class="box"><h3>Homenagem contra fiscalização e lei de benefício</h3><p>A cidade soma 290 homenagens e 6 leis de benefício direto vigente, mais de 48 homenagens por lei de benefício. O contraste individual é mais duro com Rodriguinho, 33 homenagens, 2 fiscalizações com resposta registrada e nenhuma lei de benefício vigente localizada. Graça Albaran lidera homenagens com 82, mas também soma 79 fiscalizações com resposta e 1 lei de benefício. Ana Paula Espina soma 10 homenagens, 36 fiscalizações com resposta e 2 leis de benefício. Dr. Elcio soma 8 homenagens e 40 fiscalizações com resposta, sem lei de benefício localizada.</p></div>
+    <div class="box"><h3>Viagem contra resultado localizado</h3><p>Viagens e diárias atribuídas somam R$ 37.088 em 134 viagens nos relatórios conferidos, média de R$ 277 por viagem atribuída. Geruza Reis concentra R$ 8.726 em 21 viagens, 23,5% do total, incluindo R$ 3.577 para Brasília com finalidade registrada de buscar recursos públicos para a cidade. Finalidade registrada não é resultado. Convênio, emenda, documento ou entrega posterior ligados a cada viagem não foram localizados na base conferida.</p></div>
+    <div class="box"><h3>Demanda registrada contra pauta de lei</h3><p>Mobilidade e transporte tem demanda registrada de 69,1 e nenhum projeto de lei no eixo. Urbanismo, habitação e serviços urbanos tem demanda de 49,6, 2 projetos e impacto zero. Cultura, esporte e lazer tem demanda de 36,6, 13 projetos e impacto zero nas leis de benefício. Saúde tem a maior demanda, 75,3, e também concentra 13 projetos e 32 dos 49 pontos de impacto. Assistência social e inclusão tem demanda de 3,8, 13 projetos e 9 pontos de impacto. Demanda registrada não é demanda real total.</p></div>
+  </div>
+
+  <div class="box" style="margin-top:14px">
+    <h3>O que ainda não tem dado suficiente para cruzar</h3>
+    <ul>
+      <li>Voto no orçamento e nas contas contra discurso, porque voto nominal comparável e emendas dos vereadores ao orçamento não foram localizados em base estruturada.</li>
+      <li>Presença, comissões, relatorias e projeto parado em comissão, porque atas, vídeos e transcrições comparáveis para todos não entraram nesta coleta.</li>
+      <li>Empenho, liquidação, pagamento, aditivo e preço unitário por contrato, porque a fonte acessível consultada não entregou essa série por credor.</li>
+      <li>Ouvidoria, fila de saúde, vaga em creche, transporte escolar e dimensões comparáveis do IEG-M, porque a extração primária por tema não foi fechada.</li>
+      <li>Homenageado contra doador de campanha, fornecedor e rede de interesse, porque identidade, financiamento e vínculo causal não estão provados na base atual.</li>
+      <li>Comparação com cidades pares e gasto por rua com ordem de serviço georreferenciada, porque essas bases ainda precisam ser coletadas com a mesma régua.</li>
+    </ul>
+    <div class="btnrow"><button type="button" class="btn" data-cardgen="cruzamentos">Gerar card dos cruzamentos</button><a class="btn ghost" href="#relatorio-ia">Ler o relatório de conclusão</a></div>
+  </div>
+</section>
+
 <section id="vereadoresSec">
   <div class="eyebrow">Um por um</div>
   <h2>Os 13 vereadores</h2>
@@ -452,11 +565,90 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
   <div class="transp" id="transp"></div>
 </section>
 
-<footer>
-  <p class="marca">Fiscaliza Jaguar, Jaguariúna SP</p>
-  <p>Projeto independente de acompanhamento do mandato, sem vínculo com a Câmara Municipal de Jaguariúna e sem vínculo com partido ou vereador. Os dados vêm dos dados abertos oficiais da Câmara, publicados com base na Lei 14.129 de 2021, e cada proposta desta página tem link direto para a ficha oficial.</p>
-  <p>Fonte principal, <a href="https://jaguariuna.sp.leg.br/vereadores" target="_blank" rel="noopener">página oficial dos vereadores</a> e <a href="https://www.jaguariuna.sp.leg.br/publicacoes?group=legislativo" target="_blank" rel="noopener">publicações legislativas oficiais</a>. Conferência feita em 21 de dezembro de 2026.</p>
-</footer>
+<section id="relatorio-ia" class="report">
+  <span class="reportseal"><span class="dot"></span>Atualizado mensalmente · última atualização em 21 de dezembro de 2026</span>
+  <h2 style="margin-top:22px">Relatório de Conclusão da IA</h2>
+  <p class="reportintro">Relatório analítico dos dados acessíveis e apuráveis sobre a atuação parlamentar de Jaguariúna, com metodologia, achados, limites, conclusão e fontes verificáveis.</p>
+
+  <div class="reportblock">
+    <h3>Introdução</h3>
+    <p>Este relatório fecha a leitura dos dados públicos conferidos em 21 de dezembro de 2026. A pergunta é simples. Com o poder que a Constituição entrega, com o orçamento que vota e com o custo público estimado do mandato, o que a Câmara entregou que dura para o morador.</p>
+    <p>A resposta não trata volume de papel como entrega. Pedido, pergunta e homenagem geram registro. Lei de benefício vigente, fiscalização com resposta registrada e pedido com resposta registrada são tratados como entrega mensurável porque deixam efeito ou resposta em documento oficial. Trabalho fora do registro oficial pode existir, mas não entra porque não é mensurável nesta coleta.</p>
+  </div>
+
+  <div class="reportblock">
+    <h3>Metodologia</h3>
+    <div class="methodgrid">
+      <div class="mini"><b>Recorte e reconciliação</b><p>A base original reúne 1.892 propostas de vereadores desde a posse, com propostas mais recentes de 16 de dezembro de 2026. O funil de leis recoleta por tipo e autor, inclui projeto que virou lei e saiu da lista antiga de projetos e chega a 62 projetos de lei de vereadores e 290 homenagens. A diferença para os 291 itens de homenagem e 40 propostas de lei do agrupamento antigo está explicada na seção do papel constitucional.</p></div>
+      <div class="mini"><b>Lei de benefício direto</b><p>Benefício direto cria direito, serviço, isenção, desconto, proteção fiscalizável ou obrigação com público alvo. Lei simbólica é data, selo, diploma, denominação ou homenagem. Estrutural muda regra permanente. Restritiva proíbe ou multa. Sem sanção localizada descreve o estado da fonte na coleta e não é sinônimo de arquivado.</p></div>
+      <div class="mini"><b>Fiscalização e resposta</b><p>Requerimento de informação e cobrança de contrato, gasto, fila, prazo, repasse, convênio, faturamento, pagamento, dívida, passivo ou portal da transparência conta como fiscalização. Resposta só conta quando a pauta registra resposta, complementação ou prorrogação do Executivo. Atendimento de indicação não é mensurável de forma comparável na fonte oficial.</p></div>
+      <div class="mini"><b>Índice de entrega mensurável</b><p>Lei de benefício vigente tem peso 41, conversão de projeto em lei tem peso 12, fiscalização com resposta tem peso 29 e pedido de bairro com resposta tem peso 18. Cada componente é normalizado pelo maior valor entre os 13. Homenagem vale zero. Coautoria de lei de benefício conta fracionada. Rose Guerreira é normalizada pelo tempo desde a posse em 20 de janeiro de 2025. Presidente e Mesa têm função administrativa fora do dado de proposta.</p></div>
+      <div class="mini"><b>Custo público estimado</b><p>Subsídio pela linha do tempo oficial, um assessor parlamentar por vereador com salário base da época, vales alimentação e refeição, décimo terceiro proporcional, cesta de Natal e viagens e diárias dos relatórios mensais conferidos. Encargos patronais, terço de férias e estrutura comum da Câmara não entraram. O custo é parcial, padronizado e declarado como estimado.</p></div>
+      <div class="mini"><b>Contratos e vínculo documental</b><p>Contratos vigentes vêm do PNCP, com agregados da base completa e lista detalhada dos 114 maiores valores. Valor contratado vigente não é valor pago. Cobrança nominal só conta quando o requerimento cita o nome empresarial exato. Local só cruza com contrato quando o objeto cita o local exato. Finalidade de viagem não é tratada como resultado.</p></div>
+      <div class="mini"><b>Demanda registrada e impacto</b><p>Demanda registrada combina pedidos nos bairros, requerimentos de cobrança, pedidos repetidos e consulta pública da Câmara, com pesos publicados na seção do gráfico aranha. Impacto mede potencial desenhado na lei por alcance, duração, obrigação e execução localizada. Resultado só entraria com indicador oficial de antes e depois.</p></div>
+      <div class="mini"><b>Linguagem e cautela</b><p>Não localizado significa não localizado nas fontes oficiais consultadas na data da coleta. Não prova inexistência, irregularidade, crime, intenção ou preguiça. Conta aprovada não prova serviço bom. Contrato publicado não prova serviço bem prestado. Pedido repetido não prova que a Prefeitura ignorou.</p></div>
+    </div>
+  </div>
+
+  <div class="reportblock">
+    <h3>Achados principais</h3>
+    <article class="finding"><span class="num2">1</span><div><h4>Muito papel e pouca lei de benefício que fica de pé</h4><p>Foram 62 projetos de lei de vereadores. Dezessete viraram lei vigente localizada. Dessas, 6 são de benefício direto, 3 estruturais, 2 restritivas e 6 simbólicas. Outros 7 foram aprovados e aguardavam sanção na coleta, 5 foram vetados, 2 retirados e 31 não têm sanção localizada na fonte oficial. Contra as 6 leis de benefício direto vigente foram 290 homenagens, mais de 48 homenagens por lei de benefício.</p></div></article>
+    <article class="finding"><span class="num2">2</span><div><h4>O poder real está no orçamento, no contrato e nas contas</h4><p>Vereador de Jaguariúna não tem verba própria nem emenda impositiva individual localizada na Lei Orgânica vigente. O poder real é votar orçamento municipal consolidado de cerca de R$ 774 milhões na LOA 2026, fiscalizar contratos e prestadores e julgar as contas do prefeito depois do parecer do Tribunal de Contas do Estado. Promessa de obra ou benefício como se o dinheiro fosse do vereador não tem lastro nesse desenho.</p></div></article>
+    <article class="finding"><span class="num2">3</span><div><h4>Contrato grande concentra valor e não tem fiscal nominal localizado</h4><p>O PNCP somava 1.102 contratos e empenhos vigentes e R$ 133.400.457 de valor contratado vigente. Os oito maiores prestadores concentram R$ 77,1 milhões, 57,8% do total. Nenhum requerimento conferido cita qualquer um deles pelo nome empresarial exato. A exceção que mostra fiscalização nomeada é o caso ASAMAS, com 10 requerimentos citando a entidade e passivo ainda cobrado em 2026.</p></div></article>
+    <article class="finding"><span class="num2">4</span><div><h4>Lei vigente ainda não virou indicador público de resultado</h4><p>Para nenhuma das 6 leis de benefício direto vigente foi localizado indicador público de antes e depois nas fontes consultadas. Telemedicina já era divulgada pela Prefeitura antes da lei de 2025 e a FEART já existia desde 2005. Cordão de Girassol, crachá e prioridade para pessoa com Alzheimer, campanha de check-up das mulheres e feiras de artesanato precisam de número público de pessoas atendidas, serviço entregue ou efeito medido para sair do campo do potencial.</p></div></article>
+    <article class="finding"><span class="num2">5</span><div><h4>Pedido repetido mostra problema que volta e gasto localizado nem sempre responde</h4><p>Foram 133 pedidos repetidos em 27 locais. Avenida Rinaldi soma 11 pedidos e Avenida Antonio Pinto Catão soma 10. Só 3 locais com pedido repetido aparecem pelo nome exato no objeto de contratos do recorte dos maiores valores. Parque Santa Maria tem contrato de shows, Parque Serra Dourada tem contrato compartilhado de salva-vidas e Rua Amazonas tem sublocação no mesmo endereço de um pedido de vagas. Dinheiro no mesmo local não prova solução do pedido.</p></div></article>
+    <article class="finding"><span class="num2">6</span><div><h4>Custo parecido e entrega mensurável muito diferente</h4><p>O custo público estimado dos 13 mandatos soma R$ 4.225.280. Graça Albaran tem 69,7 pontos no índice, Ana Paula Espina tem 69,6 e Zé Muniz tem 63,3. Rodriguinho tem 2,2 pontos, Rafael Blanco e Pri Adabo Protetora têm 5,5 e Cristiano Cecon tem 6,7. O custo estimado por ponto vai de R$ 4.653 com Graça Albaran até R$ 161.287 com Rodriguinho, com a ressalva de que presidente e Mesa exercem função administrativa fora do dado.</p></div></article>
+    <article class="finding"><span class="num2">7</span><div><h4>Homenagem não explica sozinha quem trabalha</h4><p>Graça Albaran lidera homenagens com 82 e também lidera o índice porque soma 79 fiscalizações com resposta registrada e 1 lei de benefício. Ana Paula Espina tem só 10 homenagens, 36 fiscalizações com resposta e 2 leis de benefício. Dr. Elcio tem 8 homenagens e 40 fiscalizações com resposta. O problema aparece quando homenagem vem com pouca fiscalização respondida e nenhuma lei de benefício localizada, como Rodriguinho com 33 homenagens, 2 fiscalizações com resposta e nenhuma lei de benefício vigente localizada.</p></div></article>
+    <article class="finding"><span class="num2">8</span><div><h4>Demanda registrada e pauta de lei não andam juntas em todos os eixos</h4><p>Mobilidade e transporte tem demanda registrada de 69,1 e nenhum projeto de lei no eixo. Urbanismo, habitação e serviços urbanos tem demanda de 49,6, 2 projetos e impacto zero. Cultura, esporte e lazer tem demanda de 36,6, 13 projetos e impacto zero. Saúde tem demanda de 75,3, 13 projetos e 32 dos 49 pontos de impacto. A Câmara legisla com mais entrega potencial onde a saúde pede e deixa buraco mensurável em mobilidade e urbanismo.</p></div></article>
+    <article class="finding"><span class="num2">9</span><div><h4>Viagem tem finalidade registrada e resultado não localizado</h4><p>Viagens e diárias atribuídas somam R$ 37.088 em 134 viagens. Geruza Reis concentra R$ 8.726 em 21 viagens. A maior viagem atribuída dela soma R$ 3.577 para Brasília com finalidade de buscar recursos públicos para a cidade. Convênio, emenda, documento ou entrega posterior ligados a cada viagem não foram localizados na base conferida. Sem resultado documentado, viagem entra como custo e finalidade, não como entrega.</p></div></article>
+    <article class="finding"><span class="num2">10</span><div><h4>Contas têm trilhos diferentes e transparência local foi cobrada</h4><p>As contas da Prefeitura de 2023 tiveram parecer favorável com ressalvas do Tribunal de Contas do Estado e aprovação na Câmara em abril de 2026. Exercícios de 2024 e 2025 seguem sem julgamento final localizado em fonte primária nesta coleta. O Siconfi estava em dia na coleta para os relatórios citados nesta página. Ao mesmo tempo, o Requerimento 325/2026 cobrou indisponibilidade do Portal da Transparência do Município e ausência de dados de contas, despesas, receitas, licitações e contratos.</p></div></article>
+  </div>
+
+  <div class="reportblock">
+    <h3>Limites do que não foi localizado</h3>
+    <ul>
+      <li>Presença em sessão, voto nominal, comissões, relatorias, pedido de vista e projeto parado em comissão sem base estruturada comparável para todos.</li>
+      <li>Empenhado, liquidado, pago, medição, nota fiscal, parecer conclusivo, aditivo estruturado e prestação de contas por contrato em fonte oficial acessível.</li>
+      <li>Regulamentação, orçamento específico, responsável, prazo e indicador de antes e depois para cada lei de benefício vigente.</li>
+      <li>Atendimento efetivo de indicação, ordem de serviço por rua e gasto genérico de manutenção com endereço preciso.</li>
+      <li>Resultado posterior de viagem, como convênio assinado, emenda liberada, documento produzido ou serviço implantado por causa da agenda.</li>
+      <li>Ouvidoria da Prefeitura, fila de saúde, vaga em creche, transporte escolar, iluminação apagada e dimensões comparáveis do IEG-M por tema.</li>
+      <li>Emendas dos vereadores ao orçamento, votos nas contas do prefeito e posição diante de cada ressalva do Tribunal de Contas em base nominal comparável.</li>
+      <li>Doador de campanha, homenageado, fornecedor e rede de interesse com identidade confirmada e vínculo causal documentado.</li>
+      <li>Comparação com cidades pares usando a mesma régua de homenagem, lei de benefício, custo da Câmara e contrato por habitante.</li>
+    </ul>
+    <p>Esses limites não enfraquecem os números encontrados. Eles marcam a fronteira entre fato apurado e próxima cobrança. Onde a fonte não entrega, a página declara e não inventa.</p>
+  </div>
+
+  <div class="conclusion">
+    <h3>Conclusão analítica</h3>
+    <p><strong>A Câmara de Jaguariúna trabalha muito no papel e entrega pouco que dura.</strong> Foram 62 projetos de lei de vereadores e só 6 leis de benefício direto vigente localizadas. No mesmo período foram 290 homenagens, mais de 48 homenagens para cada lei de benefício que ficou de pé.</p>
+    <p>O desencontro central é com o papel constitucional. Vereador não tem verba própria nem emenda impositiva individual localizada, então promessa de obra ou benefício como se o dinheiro fosse dele é palanque sem lastro no mandato. O poder real está em votar orçamento de cerca de R$ 774 milhões, fiscalizar contrato e prestador e julgar as contas do prefeito. É justamente aí que a entrega mensurável é mais fraca, com os oito maiores prestadores concentrando 57,8% do valor contratado vigente sem requerimento citando o nome empresarial exato e com pagamento e prestação de contas por contrato não localizados nas fontes oficiais consultadas.</p>
+    <p>Não é que ninguém faça nada. Há 6 leis de benefício, há fiscalização com resposta registrada, há cobrança de transparência, há cobrança sobre ASAMAS e há vereadores com entrega mensurável alta. Graça Albaran, Ana Paula Espina e Zé Muniz mostram que mandato com lei de benefício e fiscalização respondida é possível dentro da mesma Casa e com custo estimado parecido.</p>
+    <p>No conjunto, a atuação parlamentar da cidade hoje é mais de representação e intermediação do que de legislação e fiscalização com consequência. O mandato aparece, protocola e homenageia. O benefício duradouro para o cidadão ainda é a exceção, não a regra. A cobrança que muda esse quadro é documental e simples. Cada lei precisa mostrar execução e indicador. Cada contrato grande precisa mostrar fiscal nomeado, medição e pagamento. Cada viagem precisa mostrar resultado. Cada rua com pedido repetido precisa mostrar ordem de serviço, gasto e solução.</p>
+    <div class="btnrow"><button type="button" class="btn" data-cardgen="relatorio">Gerar card do relatório</button><a class="btn ghost" href="#cruzamentos">Voltar aos cruzamentos</a></div>
+  </div>
+
+  <div class="reportblock">
+    <h3>Fontes de dados verificáveis</h3>
+    <p>Os links abaixo levam às fontes oficiais usadas ou às portas oficiais de consulta dos dados citados. Cada proposta e cada contrato detalhado nesta página também tem link direto para a ficha oficial correspondente.</p>
+    <div class="sourcegrid">
+      <article class="source"><h4>Câmara Municipal de Jaguariúna</h4><p>Vereadores, publicações legislativas, projetos, requerimentos, indicações, moções, leis, pautas e relatórios de diárias.</p><a href="https://jaguariuna.sp.leg.br/vereadores" target="_blank" rel="noopener">Página oficial dos vereadores ↗</a><p><a href="https://www.jaguariuna.sp.leg.br/publicacoes?group=legislativo" target="_blank" rel="noopener">Publicações legislativas oficiais ↗</a></p><p><a href="https://www.jaguariuna.sp.leg.br/publicacoes?type=LEI" target="_blank" rel="noopener">Leis publicadas pela Câmara ↗</a></p></article>
+      <article class="source"><h4>Lei Orgânica de Jaguariúna</h4><p>Competência do Município, atribuições da Câmara, papel do vereador, controle externo e orçamento.</p><a href="https://jaguariuna.sp.leg.br/wp-content/uploads/2024/11/LOM-2024.pdf" target="_blank" rel="noopener">Abrir a Lei Orgânica em PDF ↗</a></article>
+      <article class="source"><h4>Constituição Federal</h4><p>Artigo 30 para legislar sobre interesse local, artigo 31 para fiscalização e julgamento das contas do prefeito, artigo 37 para impessoalidade e artigo 165 para PPA, LDO e LOA.</p><a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Abrir a Constituição no Planalto ↗</a></article>
+      <article class="source"><h4>Portal Nacional de Contratações Públicas</h4><p>Contratos vigentes, empresa, CNPJ, objeto, modalidade, vigência e valor contratado publicado.</p><a href="https://www.gov.br/pncp/pt-br" target="_blank" rel="noopener">Abrir o PNCP ↗</a></article>
+      <article class="source"><h4>Tribunal de Contas do Estado de São Paulo</h4><p>Controle externo, parecer prévio das contas do prefeito, contas da Mesa, Audesp e recibo de prestação de contas anual da Prefeitura de 2025.</p><a href="https://audesp.tce.sp.gov.br/recibos/2025-6595-1.pdf" target="_blank" rel="noopener">Abrir recibo oficial de 2025 ↗</a><p><a href="https://www.tce.sp.gov.br/audesp/prestacao-de-contas?page=75" target="_blank" rel="noopener">Abrir prestação de contas no Tribunal ↗</a></p></article>
+      <article class="source"><h4>Tesouro Nacional e Siconfi</h4><p>Declaração de Contas Anuais, Relatório Resumido da Execução Orçamentária, Relatório de Gestão Fiscal e matrizes de saldos contábeis.</p><a href="https://siconfi.tesouro.gov.br/siconfi/pages/public/conteudo/conteudo.jsf?id=55503" target="_blank" rel="noopener">Abrir o Siconfi do Tesouro Nacional ↗</a><p><a href="https://manualsiconfi.tesouro.gov.br/area-publica/consultas/consultar-finbra/@@pdf_view/estaTelaProximas" target="_blank" rel="noopener">Abrir manual de consulta FINBRA ↗</a></p></article>
+      <article class="source"><h4>Prefeitura de Jaguariúna</h4><p>Ata da audiência pública do orçamento com a LOA 2026 e divulgações oficiais usadas para checar serviço anterior à lei.</p><a href="http://www.jaguariuna.sp.gov.br/portais/transparencia/wp-content/uploads/2026/01/ATA-LDO_2026.pdf" target="_blank" rel="noopener">Abrir ata do orçamento ↗</a><p><a href="https://municipio.jaguariuna.sp.gov.br/noticias/saude/2771/" target="_blank" rel="noopener">Abrir divulgação de telemedicina ↗</a></p><p><a href="https://municipio.jaguariuna.sp.gov.br/turismo/atrativos/feart-feira-de-artesanato/" target="_blank" rel="noopener">Abrir página oficial da FEART ↗</a></p></article>
+      <article class="source"><h4>Caso ASAMAS</h4><p>Contrato de gestão histórico, julgamento estadual, arquivamento federal por risco e relevância e cobranças posteriores na Câmara.</p><a href="https://www.sijur.com.br/dou/2025/12/15/acordao-2983-2025-plenario.html" target="_blank" rel="noopener">Abrir reprodução do Acórdão 2983/2025 do TCU ↗</a></article>
+    </div>
+  </div>
+
+  <div class="reportfoot">
+    <p class="marca">Fiscaliza Jaguar, Jaguariúna SP</p>
+    <p>Projeto independente de acompanhamento do mandato, sem vínculo com a Câmara Municipal de Jaguariúna e sem vínculo com partido ou vereador. Os dados vêm de fontes oficiais e cada proposta desta página tem link direto para a ficha oficial. Endereço público desta edição em <a href="https://fiscalizajaguar.github.io/fiscaliza-jaguar/">fiscalizajaguar.github.io/fiscaliza-jaguar</a>. Conferência feita em 21 de dezembro de 2026.</p>
+  </div>
+</section>
 </div>
 <div class="modal" id="cardModal" role="dialog" aria-modal="true" aria-label="Gerador de card para cobrar">
  <div class="modalbox">
@@ -548,7 +740,7 @@ function miniHTML(it){
  var autores=it.a.map(function(idx){return VER[idx].urna;}).join(", ");
  var mail="";
  it.a.forEach(function(idx){var v=VER[idx];if(v.email&&!mail){mail='<a href="mailto:'+v.email+'?subject='+encodeURIComponent("Cobrança sobre pedido repetido em Jaguariúna")+'&body='+encodeURIComponent("Olá, vereador ou vereadora. Vi no Fiscaliza Jaguar que este pedido já foi feito mais de uma vez e quero saber o andamento. Proposta "+it.c+", "+it.t+". Ficha oficial, https://jaguariuna.sp.leg.br/publicacoes/"+it.u)+'">Cobrar por e-mail oficial</a>';}});
- return '<div class="mini"><b>'+esc(it.t)+'</b><div class="m">'+dataFmt(it.d)+' · '+esc(it.c)+' · '+esc(autores)+'</div>'+
+ return '<div class="mini"><b>'+esc(limpar(it.t))+'</b><div class="m">'+dataFmt(it.d)+' · '+esc(it.c)+' · '+esc(autores)+'</div>'+
  '<a href="https://jaguariuna.sp.leg.br/publicacoes/'+it.u+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a>'+mail+'</div>';
 }
 
@@ -879,10 +1071,10 @@ function renderRank(){
    'Custo por mês de mandato '+moeda(p.custo/p.meses)+'. '+(p.ben>0?'Custo por lei de benefício vigente '+moeda(p.custo/p.ben)+'. ':'Sem lei de benefício vigente localizada, custo por lei não é calculável. ')+
    'Custo por ponto de entrega '+(p.indice>0?moeda(p.custo/p.indice):"não calculável")+'.'+
    (leis.length?'<details><summary>Ver os projetos e leis um por um</summary>'+leis.map(function(f){
-     return '<div class="mini"><b>'+esc(f.c)+' · '+esc(f.n)+'</b><div class="m">Situação '+esc(f.s)+' · classe '+esc(f.cl)+'</div>'+(f.u?'<a href="https://jaguariuna.sp.leg.br/publicacoes/'+f.u+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a>':"")+'</div>';
+     return '<div class="mini"><b>'+esc(f.c)+' · '+esc(limpar(f.n))+'</b><div class="m">Situação '+esc(f.s)+' · classe '+esc(f.cl)+'</div>'+(f.u?'<a href="https://jaguariuna.sp.leg.br/publicacoes/'+f.u+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a>':"")+'</div>';
     }).join("")+'</details>':"")+
    (p.trips.length?'<details><summary>Ver as viagens mais caras</summary>'+p.trips.map(function(t){
-     return '<div class="mini"><b>'+esc(t.dest||"Destino não identificado")+' · '+moeda2(t.v)+'</b><div class="m">'+esc(t.d)+' · '+esc(t.fim)+'</div><a href="https://www.jaguariuna.sp.leg.br/publicacoes?type=DIARIA" target="_blank" rel="noopener">Relatórios de diárias ↗</a></div>';
+     return '<div class="mini"><b>'+esc(limpar(t.dest||"Destino não identificado"))+' · '+moeda2(t.v)+'</b><div class="m">'+esc(t.d)+' · '+esc(limpar(t.fim))+'</div><a href="https://www.jaguariuna.sp.leg.br/publicacoes?type=DIARIA" target="_blank" rel="noopener">Relatórios de diárias ↗</a></div>';
     }).join("")+'</details>':"")+
    '<div class="btnrow"><button type="button" class="btn" data-cardgen="vereador" data-idx="'+p.i+'">Gerar card para cobrar</button></div></div>';
   }
@@ -910,6 +1102,12 @@ var areas=["Todas as áreas"].concat(Object.keys(AGG.areas).sort());
 document.getElementById("areaContrato").innerHTML=areas.map(function(a){return '<option value="'+esc(a)+'">'+esc(a)+'</option>';}).join("");
 var mostrarContratos=8;
 function cnpjFmt(c){c=String(c||"");return c.length===14?c.slice(0,2)+"."+c.slice(2,5)+"."+c.slice(5,8)+"/"+c.slice(8,12)+"-"+c.slice(12):c;}
+function cobrancasNomeExato(c){
+ var nome=norm(c.empresa);
+ return ITEMS.filter(function(it){
+  return it.g==="perguntas"&&norm(it.t+" "+it.r).indexOf(nome)>=0;
+ });
+}
 function renderContratos(){
  var q=norm(document.getElementById("buscaContrato").value.trim());
  var area=document.getElementById("areaContrato").value;
@@ -927,14 +1125,15 @@ function renderContratos(){
  document.getElementById("mostrandoContratos").textContent="Mostrando "+Math.min(mostrarContratos,lista.length)+" de "+lista.length+" contratos do recorte de maiores valores vigentes. A base completa tem "+fmt(AGG.vigentes)+" vigentes no PNCP.";
  document.getElementById("listaContratos").innerHTML=lista.slice(0,mostrarContratos).map(function(c){
   var idx=CONTRATOS.indexOf(c);
-  var cob=c.cobrancas&&c.cobrancas.length?c.cobrancas.map(function(h){
-   return '<div class="mini"><b>'+esc(h.c)+' · '+esc(h.t)+'</b><div class="m">Autoria '+h.a.map(function(a){return VER[a].urna;}).join(", ")+'</div><a href="https://jaguariuna.sp.leg.br/publicacoes/'+h.u+'" target="_blank" rel="noopener">Abrir requerimento ↗</a></div>';
-  }).join(""):'<p>Sem cobrança de vereador localizada citando esta empresa nos requerimentos conferidos. A cobrança é dever da Casa inteira e a ausência de registro não prova omissão de uma pessoa específica.</p>';
+  var cobrancas=cobrancasNomeExato(c);
+  var cob=cobrancas.length?cobrancas.map(function(h){
+   return '<div class="mini"><b>'+esc(h.c)+' · '+esc(limpar(h.t))+'</b><div class="m">Autoria '+h.a.map(function(a){return VER[a].urna;}).join(", ")+'</div><a href="https://jaguariuna.sp.leg.br/publicacoes/'+h.u+'" target="_blank" rel="noopener">Abrir requerimento ↗</a></div>';
+  }).join(""):'<p>Sem requerimento localizado citando o nome empresarial exato nos itens conferidos da Câmara. Fiscalização por tema, comissão ou audiência pode existir fora desse vínculo nominal. A ausência de registro nominal não prova omissão de uma pessoa específica.</p>';
   return '<article class="contrato"><div class="eyebrow">'+esc(c.area)+' · '+esc(c.secretaria)+'</div><h3>'+esc(c.empresa)+'</h3>'+
-  '<div class="valor">'+moeda2(c.atual||0)+'</div><p>'+esc(c.objeto)+'</p>'+
+  '<div class="valor">'+moeda2(c.atual||0)+'</div><p>'+esc(limpar(c.objeto))+'</p>'+
   '<div class="meta2"><span>CNPJ '+cnpjFmt(c.cnpj)+'</span><span>Contrato '+esc(c.contrato)+'</span><span>Processo '+esc(c.processo||"não informado")+'</span><span>'+esc(c.modalidade)+'</span><span>Vigência de '+dataFmt(c.ini)+' a '+dataFmt(c.fim)+'</span><span>Valor inicial '+moeda2(c.inicial||0)+'</span></div>'+
   '<p><strong>Prestação de contas.</strong> Relatório de execução, medição, nota fiscal, parecer conclusivo ou comissão de fiscalização não localizados nas fontes oficiais consultadas em 21 de dezembro de 2026, PNCP, licitações da Prefeitura, transparência da Câmara e decisões de tribunal localizadas. Empenhado, liquidado e pago também não localizados por contrato nesta coleta. Aditivos não vieram estruturados na consulta ao PNCP e o valor atual é o valor global publicado.</p>'+
-  '<details><summary>Cobrança de vereador sobre esta empresa</summary>'+cob+'</details>'+
+  '<details><summary>Cobrança com nome empresarial exato</summary>'+cob+'</details>'+
   '<div class="btnrow"><button type="button" class="btn" data-cardgen="contrato" data-idx="'+idx+'">Gerar card do contrato</button>'+
   '<a class="btn ghost" href="https://pncp.gov.br/app/contratos/'+c.pncp.split("-2-")[0]+'/'+c.pncp.split("/")[1]+'/'+Number(c.pncp.split("-2-")[1].split("/")[0])+'" target="_blank" rel="noopener">Abrir no PNCP ↗</a></div></article>';
  }).join("")||'<p class="empty">Nenhum contrato do recorte com esse filtro. Limpe a busca ou troque a área.</p>';
@@ -1024,9 +1223,17 @@ function dadosCard(tipo,idx){
   var c=CONTRATOS[idx];
   return {titulo:c.empresa,sub:c.area+" · contrato "+c.contrato,pergunta:"Quem está fiscalizando isso?",
    nums:[[moeda(c.atual||0),"valor contratado vigente"],[c.modalidade,"modalidade"],[dataFmt(c.fim),"fim da vigência"],["Não localizado","prestação de contas na fonte"]],
-   contraste:c.objeto+" Valor contratado não é valor pago. Prestação de contas não localizada nas fontes oficiais consultadas em 21 de dezembro de 2026.",
+   contraste:limpar(c.objeto)+" Valor contratado não é valor pago. Prestação de contas não localizada nas fontes oficiais consultadas em 21 de dezembro de 2026. "+(cobrancasNomeExato(c).length?"Há requerimento citando o nome empresarial exato.":"Sem requerimento citando o nome empresarial exato nos itens conferidos."),
    link:"https://pncp.gov.br/app/contratos/"+c.pncp.split("-2-")[0]+"/"+c.pncp.split("/")[1]+"/"+Number(c.pncp.split("-2-")[1].split("/")[0]),legendaBase:c.empresa};
  }
+ if(tipo==="cruzamentos")return {titulo:"Cruzamentos que a fonte sustenta",sub:"Dados acessíveis e apuráveis até 21 de dezembro de 2026",pergunta:"Contrato grande tem fiscal nomeado, lei tem indicador e rua repetida tem solução documentada?",
+  nums:[["57,8%","do valor vigente nos oito maiores prestadores"],["3 de 27","locais repetidos com contrato citando o local exato"],["133","pedidos repetidos em 27 locais"],["R$ 11.003","custo estimado por ponto de entrega"]],
+  contraste:"Os oito maiores prestadores somam R$ 77,1 milhões e nenhum requerimento conferido cita qualquer um pelo nome empresarial exato. Dinheiro no mesmo local não prova solução do pedido.",
+  link:"https://fiscalizajaguar.github.io/fiscaliza-jaguar/#cruzamentos",legendaBase:"Cruzamentos do Fiscaliza Jaguar"};
+ if(tipo==="relatorio")return {titulo:"Relatório de Conclusão da IA",sub:"Atualizado mensalmente, última atualização em 21 de dezembro de 2026",pergunta:"A Câmara trabalha muito no papel e entrega pouco que dura. Cadê execução, indicador e fiscal nomeado?",
+  nums:[["62","projetos de lei de vereadores"],["6","leis de benefício direto vigente"],["290","homenagens"],["R$ 774 mi","orçamento municipal votado"]],
+  contraste:"Vereador não tem verba própria nem emenda impositiva individual localizada. O poder real está em orçamento, fiscalização de contratos e julgamento de contas.",
+  link:"https://fiscalizajaguar.github.io/fiscaliza-jaguar/#relatorio-ia",legendaBase:"Relatório de Conclusão da IA"};
  return {titulo:"Contas da cidade",sub:"Estado e Federação, papéis diferentes",pergunta:"Conta aprovada não significa serviço bom. Quem está cobrando os apontamentos?",
   nums:[["2023","contas da Prefeitura aprovadas na Câmara"],["32,89%","pessoal sobre a receita, limite de 54%"],["Siconfi","relatórios fiscais entregues na coleta"],["325/2026","requerimento cobrando o Portal da Transparência"]],
   contraste:"O Tribunal de Contas do Estado emite parecer e a Câmara julga. A União recebe relatórios no Siconfi e fiscaliza o dinheiro federal.",
@@ -1035,9 +1242,9 @@ function dadosCard(tipo,idx){
 function legendaCard(d){
  var nome=d.legendaBase||d.titulo;
  var nums=d.nums.map(function(n){return n[0]+" "+n[1];}).join(", ");
- if(tomAtual==="educada")return nome+", pode explicar para a cidade? Os dados oficiais mostram "+nums+". "+d.pergunta+" Marque o perfil aqui e responda com documento. Dados da Câmara e do PNCP no Fiscaliza Jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #Fiscalizacao";
- if(tomAtual==="prioridade")return "Prioridade em Jaguariúna. "+nome+" soma "+nums+". "+d.pergunta+" A cidade merece entrega que dura, não só registro bonito. Marque o perfil aqui. Dados oficiais no Fiscaliza Jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #DinheiroPublico";
- return nome+", desde a posse os dados oficiais mostram "+nums+". "+d.pergunta+" A cidade quer saber o que dura desse trabalho. Marque o perfil aqui e cobre com documento. Dados oficiais no Fiscaliza Jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #Cobranca";
+ if(tomAtual==="educada")return nome+", pode explicar para a cidade? Os dados oficiais mostram "+nums+". "+d.pergunta+" Marque o perfil aqui e responda com documento. Dados da Câmara e do PNCP no Fiscaliza Jaguar, fiscalizajaguar.github.io/fiscaliza-jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #Fiscalizacao";
+ if(tomAtual==="prioridade")return "Prioridade em Jaguariúna. "+nome+" soma "+nums+". "+d.pergunta+" A cidade merece entrega que dura, não só registro bonito. Marque o perfil aqui. Dados oficiais no Fiscaliza Jaguar, fiscalizajaguar.github.io/fiscaliza-jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #DinheiroPublico";
+ return nome+", desde a posse os dados oficiais mostram "+nums+". "+d.pergunta+" A cidade quer saber o que dura desse trabalho. Marque o perfil aqui e cobre com documento. Dados oficiais no Fiscaliza Jaguar, fiscalizajaguar.github.io/fiscaliza-jaguar, coleta de 21 de dezembro de 2026. #Jaguariuna #Transparencia #Cobranca";
 }
 function quebra(ctx,texto,maxLargura){
  /* quebra por palavra e, em palavra ou endereço longo demais, por trecho,
@@ -1138,7 +1345,7 @@ function desenhaCard(){
     para número, fonte, data, marca, QR e endereço nunca se encavalarem */
  var qrTam=base.qr,larguraRodape=largura-qrTam-40;
  var fonteBloco=blocoTexto(ctx,"Fonte oficial, Câmara de Jaguariúna e PNCP","800",25,larguraRodape,1.3);
- var coletaBloco=blocoTexto(ctx,"Coleta de 21 de dezembro de 2026 · Fiscaliza Jaguar","600",23,larguraRodape,1.3);
+ var coletaBloco=blocoTexto(ctx,"Coleta de 21 de dezembro de 2026 · fiscalizajaguar.github.io/fiscaliza-jaguar","600",23,larguraRodape,1.3);
  var linkBloco=blocoTexto(ctx,cardAtual.link.replace("https://",""),"600",23,larguraRodape,1.3);
  var rodapeAltura=Math.max(qrTam+16,fonteBloco.altura+coletaBloco.altura+linkBloco.altura);
  var rodapeTopo=H-base.fundo-rodapeAltura;
@@ -1337,7 +1544,7 @@ function renderSpider(){
  document.getElementById("spiderLista").innerHTML=SP.axes.map(function(ax,i){
   var lista=DERIVED.funnel.filter(function(f){return f.tema===i&&(spiderVer<0||f.a.indexOf(spiderVer)>=0);});
   return '<h3 style="margin:22px 0 8px">'+esc(ax)+'</h3>'+(lista.length?lista.map(function(f){
-   return '<div class="mini"><b>'+esc(f.c)+' · '+esc(f.n)+'</b><div class="m">'+f.a.map(function(a){return VER[a].urna;}).join(", ")+' · '+esc(f.s)+' · '+esc(f.cl)+(f.impacto?' · impacto '+f.impacto+' de 12':"")+'</div>'+(f.u?'<a href="https://jaguariuna.sp.leg.br/publicacoes/'+f.u+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a>':"")+'</div>';
+   return '<div class="mini"><b>'+esc(f.c)+' · '+esc(limpar(f.n))+'</b><div class="m">'+f.a.map(function(a){return VER[a].urna;}).join(", ")+' · '+esc(f.s)+' · '+esc(f.cl)+(f.impacto?' · impacto '+f.impacto+' de 12':"")+'</div>'+(f.u?'<a href="https://jaguariuna.sp.leg.br/publicacoes/'+f.u+'" target="_blank" rel="noopener">Abrir na Câmara ↗</a>':"")+'</div>';
   }).join(""):'<p class="empty">Nenhum projeto neste eixo no recorte.</p>');
  }).join("");
 }
