@@ -10,7 +10,7 @@ A série editorial do projeto se chama **Homenagem ou Trabalho**.
 
 ## Ver a página
 
-A página pública está em [Fiscaliza Jaguar](https://r4rafael.github.io/fiscaliza-jaguar/) e o código aberto está em [r4rafael/fiscaliza-jaguar](https://github.com/r4rafael/fiscaliza-jaguar).
+A página pública está em [Fiscaliza Jaguar](https://fiscalizajaguar.github.io/fiscaliza-jaguar/) e o código aberto está em [fiscalizajaguar/fiscaliza-jaguar](https://github.com/fiscalizajaguar/fiscaliza-jaguar).
 
 Para abrir localmente, baixe ou clone o repositório e abra o arquivo `index.html` no navegador. Também é possível servir a pasta com um servidor local simples.
 
