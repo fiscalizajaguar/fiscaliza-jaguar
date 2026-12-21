@@ -31,6 +31,17 @@ a{color:#0b57d0}
 .salary .label{color:#f2a49b;font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
 .salary .value{font-size:clamp(42px,8.6vw,76px);font-weight:900;letter-spacing:-.03em;line-height:1.05;margin:8px 0 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .salary .note{color:#c7d2db;font-size:15px;line-height:1.5;max-width:760px}
+.perguntas-cta{display:flex;align-items:center;gap:22px;background:#e8210c;color:#fff;border-radius:20px;padding:26px 28px 24px;margin-top:14px;text-decoration:none;box-shadow:0 14px 34px rgba(12,20,28,.18)}
+.perguntas-cta:hover{background:#cf1b09}
+.perguntas-cta:focus-visible{outline:4px solid #101418;outline-offset:3px}
+.perguntas-cta .cta-texto{flex:1;min-width:0}
+.perguntas-cta .label{color:#fff;font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.perguntas-cta .titulo{display:block;font-size:clamp(40px,8vw,72px);font-weight:900;letter-spacing:-.03em;line-height:1.02;text-transform:uppercase;margin:8px 0 8px}
+.perguntas-cta .note{display:block;color:#fff;font-size:15.5px;font-weight:600;line-height:1.5;max-width:760px}
+.perguntas-cta .cta-acao{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#c91808;border-radius:999px;padding:13px 20px;font-weight:900;font-size:16px;margin-top:16px}
+.perguntas-cta .cta-seta{flex:0 0 auto;width:clamp(64px,10vw,96px);height:clamp(64px,10vw,96px);border:4px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:clamp(34px,6vw,54px);font-weight:900;line-height:1}
+#perguntas-dificeis{scroll-margin-top:24px}
+@media (max-width:600px){.perguntas-cta{padding:22px 20px;gap:14px}.perguntas-cta .cta-seta{width:56px;height:56px;border-width:3px;font-size:30px}.perguntas-cta .cta-acao{padding:12px 16px;font-size:15px}}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 10px}
 .stat{background:#f2f5f7;border-radius:16px;padding:18px 18px 16px}
 .stat .n{font-size:clamp(30px,5vw,44px);font-weight:900;letter-spacing:-.03em;line-height:1}
@@ -342,6 +353,15 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
     <div class="value" id="salarioTotal">R$ 0,00</div>
     <div class="note">E subindo agora. Estimativa pela linha do tempo oficial do subsídio, vereador de R$ 6.377,22 em janeiro e fevereiro de 2025, R$ 6.685,23 de março de 2025 a fevereiro de 2026 e R$ 6.970,02 desde março de 2026, presidente de R$ 7.628,87, R$ 7.997,34 e R$ 8.338,03 nos mesmos períodos. Licenças e suplências podem alterar o valor efetivamente pago.</div>
   </div>
+  <a class="perguntas-cta" href="#perguntas-dificeis" aria-label="Ir para Perguntas difíceis e montar a sua pergunta">
+    <span class="cta-texto">
+      <span class="label">Cobre com documento</span>
+      <span class="titulo">Perguntas difíceis</span>
+      <span class="note">Monte a sua pergunta por assunto, bairro ou rua e vereador, e cobre documento, número, prazo e responsável.</span>
+      <span class="cta-acao">Montar minha pergunta <span aria-hidden="true">↓</span></span>
+    </span>
+    <span class="cta-seta" aria-hidden="true">?</span>
+  </a>
   <div class="stats" id="stats"></div>
   <p class="checkline">Última conferência na Câmara em 21 de dezembro de 2026, nos dados abertos oficiais da Câmara Municipal de Jaguariúna. As propostas mais recentes da base são de 16 de dezembro de 2026.</p>
 </header>
