@@ -81,3 +81,11 @@ Conta aprovada não significa serviço bom nem contrato limpo. Apontamento de tr
 ## Cuidados de honestidade
 
 Não invente benefício, atendimento de indicação, execução de programa, vigência de lei, pagamento de contrato, prestação de contas ou qualidade de serviço. Pedido repetido não prova descaso. Contrato grande não prova crime. Nenhuma acusação de crime, descaso ou intenção deve ser feita sem prova documental. Mostre os números, a fonte, a data e o limite da coleta.
+
+## Trabalho de Mesa
+
+Cargo na Mesa Diretora não pontua e não entra no índice de entrega. O trabalho de Mesa é medido em dimensão separada, exibida ao lado do índice no perfil de cada membro da Mesa, só com ato publicado em documento oficial e com assinatura ou autoria identificada.
+
+Em Jaguariúna a coleta de janeiro de 2025 a dezembro de 2026, feita em 26 de dezembro de 2026 nas séries oficiais do site da Câmara, contou 53 atos da Mesa assinados pelos quatro membros, 16 com efeito e 37 de rotina e de pessoal pela leitura do assunto de cada ato, 343 portarias da Presidência pela numeração sequencial publicada, 113 em 2025 e 230 em 2026, e 91 atas de sessão publicadas, contadas no nível da Mesa como colegiado.
+
+Limites declarados. A separação entre rotina e efeito não foi feita portaria por portaria, só por amostragem de assuntos. Não foi verificado quem presidiu cada sessão. Número de série sem publicação na listagem oficial não entra. Trabalho sem documento publicado não entra porque não é mensurável.

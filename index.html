@@ -337,6 +337,7 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
 .asamas .cardpub .btn{margin-top:auto;width:100%}
 @media (max-width:900px){.asamas .cards-publicaveis{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.asamas .cards-publicaveis{grid-template-columns:1fr}.asamas .alerta{padding:22px 18px}.asamas .perguntaslista li{grid-template-columns:40px minmax(0,1fr);gap:12px}.asamas .perguntaslista li:before{font-size:30px}}
+.constblock .m{color:#5a666f;font-size:13px;margin:6px 0 0;line-height:1.5}
 </style>
 </head>
 <body>
@@ -628,6 +629,27 @@ summary{cursor:pointer;font-weight:900;padding:10px 0;min-height:44px}
   </div>
   <p class="mostrando" id="mostrando"></p>
   <div class="cards" id="cards"></div>
+</section>
+
+
+<section id="mesa">
+  <div class="eyebrow">Dimensão separada</div>
+  <h2>Trabalho de Mesa</h2>
+  <p class="lede">Quem tem cargo na Mesa Diretora faz trabalho administrativo que o índice de entrega não mede, revisar, assinar, convocar e fazer a casa funcionar. Esta seção mede esse trabalho com a mesma régua do resto do site, só entra ato publicado em documento oficial. Cargo não pontua. Só ato documentado conta. E nada aqui soma ponto no índice de entrega nem muda o ranking.</p>
+  <div class="methodgrid" id="mesaGrid"></div>
+  <div class="reportblock">
+    <h3>Como o trabalho de Mesa é medido</h3>
+    <div class="methodgrid">
+      <div class="mini"><b>Cargo não pontua</b><p>Presidente, vice e secretários não ganham ponto pelo título. O que aparece aqui é a contagem de atos publicados com assinatura ou autoria identificada no documento oficial.</p></div>
+      <div class="mini"><b>Atos da Mesa</b><p>Decisões assinadas pelos quatro membros da Mesa, como orçamento da Câmara, diretrizes orçamentárias, transferências de dotação, reajustes de benefícios e nomeações. Na coleta de janeiro de 2025 a dezembro de 2026 foram 53 atos, 31 em 2025 e 22 em 2026.</p></div>
+      <div class="mini"><b>Rotina e ato com efeito</b><p>Ato com efeito muda regra, orçamento ou decisão da casa. Ato de rotina trata de pessoal e expediente, nomeação, exoneração e prorrogação de contrato temporário. Dos 53 atos da Mesa, 16 têm efeito e 37 são de rotina e de pessoal, pela leitura do assunto de cada ato na listagem oficial.</p></div>
+      <div class="mini"><b>Portarias da Presidência</b><p>Portaria é ato assinado só pelo presidente. A numeração publicada chegou a 113 em 2025 e a 230 em 2026, total de 343 portarias no período. A leitura de amostra dos assuntos mostra maioria de rotina, férias e substituições, e minoria com efeito, como designação de fiscais e gestores de contrato e criação de comissões. A separação entre rotina e efeito não foi feita portaria por portaria e esse limite fica declarado.</p></div>
+      <div class="mini"><b>Sessões e atas</b><p>Foram 91 atas de sessão publicadas no período, 57 de sessões ordinárias e 34 de extraordinárias, 45 em 2025 e 46 em 2026. A contagem é da Mesa como colegiado que conduz os trabalhos. Não foi verificado quem presidiu cada sessão, porque a ata nem sempre identifica a presidência de forma comparável, e atas de sessões recentes ainda não publicadas não entram.</p></div>
+      <div class="mini"><b>Limites da coleta</b><p>A contagem usa a numeração sequencial das séries oficiais publicadas no site da Câmara até 26 de dezembro de 2026. Número da série sem publicação na listagem não entra. Trabalho de Mesa sem documento publicado, conversa, articulação e revisão informal, não entra porque não é mensurável, igual à regra usada no resto do site.</p></div>
+      <div class="mini"><b>Fora do índice</b><p>Esta dimensão fica ao lado do índice de entrega no perfil de cada membro da Mesa e não altera índice, peso nem ranking de ninguém. A Mesa do biênio 2025 e 2026 tem Rodriguinho na presidência, Paula Savioli na vice-presidência, Rafael Blanco como primeiro secretário e Jorge Fisioterapeuta como segundo secretário. Em dezembro de 2026 Rodriguinho foi reeleito presidente para o biênio seguinte.</p></div>
+      <div class="mini"><b>Fonte</b><p>Publicações oficiais da Câmara Municipal de Jaguariúna em jaguariuna.sp.leg.br, séries de atos da Mesa, portarias da Presidência e atas de sessão. Coleta em 26 de dezembro de 2026.</p></div>
+    </div>
+  </div>
 </section>
 
 <section id="transparencia">
@@ -1114,6 +1136,36 @@ var partidoSel="", buscaVer="", ordenarSel="nome", cardAberto="";
  document.getElementById("filtroPartido").innerHTML=opts;
 })();
 
+
+var MESA={
+ periodo:"janeiro de 2025 a dezembro de 2026",
+ coleta:"26 de dezembro de 2026",
+ atosMesa:{total:53,efeito:16,rotina:37,ano2025:31,ano2026:22},
+ portarias:{total:343,ano2025:113,ano2026:230},
+ atas:{total:91,ordinarias:57,extraordinarias:34,ano2025:45,ano2026:46},
+ membros:{
+  "Rodriguinho":{cargo:"Presidente da Câmara",portarias:343},
+  "Paula Savioli":{cargo:"Vice-presidente da Câmara",portarias:0},
+  "Rafael Blanco":{cargo:"Primeiro secretário da Câmara",portarias:0},
+  "Jorge Fisioterapeuta":{cargo:"Segundo secretário da Câmara",portarias:0}
+ }
+};
+function mesaBlockHTML(idx){
+ if(typeof MESA==="undefined")return "";
+ var v=DATA.vereadores[idx];
+ var m=MESA.membros[v.urna];
+ if(!m)return "";
+ var h='<div class="constblock"><h5>Trabalho de Mesa, dimensão separada</h5>'+
+ '<div class="linha2"><span>Atos da Mesa assinados</span><b>'+MESA.atosMesa.total+'</b></div>'+
+ '<div class="linha2"><span>Atos com efeito, regra, orçamento e decisão</span><b>'+MESA.atosMesa.efeito+'</b></div>'+
+ '<div class="linha2"><span>Atos de rotina e de pessoal</span><b>'+MESA.atosMesa.rotina+'</b></div>';
+ if(m.portarias>0){
+  h+='<div class="linha2"><span>Portarias da Presidência assinadas</span><b>'+m.portarias+'</b></div>';
+ }
+ h+='<div class="linha2"><span>Sessões com ata publicada no período, Mesa como colegiado</span><b>'+MESA.atas.total+'</b></div>'+
+ '<p class="m">Trabalho de Mesa não soma ponto no índice de entrega. Cargo não pontua, só ato documentado conta. <a href="#mesa">Ver como o trabalho de Mesa é medido</a></p></div>';
+ return h;
+}
 function constBlockHTML(idx){
  if(typeof DERIVED==="undefined")return "";
  var p=DERIVED.per[idx];
@@ -1127,7 +1179,7 @@ function constBlockHTML(idx){
  '<div class="linha2"><span>Custo público estimado do mandato</span><b>'+p.custo.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0})+'</b></div>'+
  '<div class="linha2"><span>Viagens e diárias</span><b>'+p.viagem.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0})+'</b></div>'+
  '<div class="btnrow"><button type="button" class="btn" data-cardgen="vereador" data-idx="'+idx+'">Gerar card para cobrar</button>'+
- '<a class="btn ghost" href="#trabalho">Ver decomposição</a></div></div>';
+ '<a class="btn ghost" href="#trabalho">Ver decomposição</a></div></div>'+mesaBlockHTML(idx);
 }
 function renderCards(){
  var lista=VER.map(function(v,idx){return {v:v,idx:idx,total:contagemVer(idx)};});
@@ -2284,6 +2336,25 @@ legendaCard=function(d){
   " Veja a linha do tempo, as fontes e os cards em https://fiscalizajaguar.github.io/fiscaliza-jaguar/"+
   " #Jaguariuna #ASAMAS #Transparencia #Fiscalizacao";
 };
+</script>
+
+<script>
+(function(){
+ var el=document.getElementById("mesaGrid");
+ if(!el||typeof MESA==="undefined")return;
+ var ordem=["Rodriguinho","Paula Savioli","Rafael Blanco","Jorge Fisioterapeuta"];
+ var h="";
+ ordem.forEach(function(nome){
+  var m=MESA.membros[nome];
+  h+='<div class="mini"><b>'+nome+'</b><p class="m">'+m.cargo+'</p>'+
+  '<p>'+MESA.atosMesa.total+' atos da Mesa assinados, '+MESA.atosMesa.efeito+' com efeito e '+MESA.atosMesa.rotina+' de rotina e de pessoal.</p>';
+  if(m.portarias>0){
+   h+='<p>'+m.portarias+' portarias da Presidência assinadas no período.</p>';
+  }
+  h+='<p>'+MESA.atas.total+' sessões com ata publicada no período, contagem da Mesa como colegiado.</p></div>';
+ });
+ el.innerHTML=h;
+})();
 </script>
 </body>
 </html>
